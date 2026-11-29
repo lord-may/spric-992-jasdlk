@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.8373,40.8114],"type":"Point"},"properties":{"convexHull":null,"customersAffectedNumber":21,"deviceLatitudeLocation":40.8114,"deviceLongitudeLocation":-85.8373,"outageCause":"unplanned","sourceEventNumber":"20261129000019"},"type":"Feature"}
+{"geometry":{"coordinates":[-85.8374,40.811],"type":"Point"},"properties":{"convexHull":[{"lat":40.811,"lng":-85.8374},{"lat":40.8125,"lng":-85.8374},{"lat":40.8117,"lng":-85.8365}],"customersAffectedNumber":62,"deviceLatitudeLocation":40.811,"deviceLongitudeLocation":-85.8374,"outageCause":"unplanned","sourceEventNumber":"20261129000019"},"type":"Feature"}
 ]}

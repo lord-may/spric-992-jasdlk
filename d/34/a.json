@@ -1,7 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-101.315573,37.967779],"type":"Point"},"properties":{"cause":"400 Decay/age of material/equipment","crewAssigned":true,"id":"450326","nbrOut":1,"planned":false,"timeOff":1795883271000},"type":"Feature"},
-{"geometry":{"coordinates":[-100.889421,37.947961],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":false,"id":"450372","nbrOut":1,"planned":false,"timeOff":1795980238000},"type":"Feature"},
-{"geometry":{"coordinates":[-100.902043,37.945928],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":false,"id":"450373","nbrOut":1,"planned":false,"timeOff":1795980247000},"type":"Feature"},
-{"geometry":{"coordinates":[-100.896635,37.949193],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":false,"id":"450376","nbrOut":1,"planned":false,"timeOff":1795980239000},"type":"Feature"},
-{"geometry":{"coordinates":[-100.880744,37.945991],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":false,"id":"450377","nbrOut":3,"planned":false,"timeOff":1795980247000},"type":"Feature"}
+{"geometry":{"coordinates":[-100.889421,37.947961],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":true,"id":"450372","nbrOut":1,"planned":false,"timeOff":1795980238000},"type":"Feature"},
+{"geometry":{"coordinates":[-100.902043,37.945928],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":true,"id":"450373","nbrOut":1,"planned":false,"timeOff":1795980247000},"type":"Feature"},
+{"geometry":{"coordinates":[-100.896635,37.949193],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":true,"id":"450376","nbrOut":1,"planned":false,"timeOff":1795980239000},"type":"Feature"},
+{"geometry":{"coordinates":[-100.880744,37.945991],"type":"Point"},"properties":{"cause":"996 Cause Unknown Default","crewAssigned":true,"id":"450377","nbrOut":3,"planned":false,"timeOff":1795980247000},"type":"Feature"}
 ]}

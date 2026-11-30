@@ -4,7 +4,7 @@
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLINTON","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
@@ -23,9 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"80","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.374263,39.880373],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1824150","IND":"D","LAT":"39.88037324","LNG":"-84.3742631385405","OutageTime":"11/29/2026 05:23 PM","TOTALCUSTS":"5"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.200408,39.85102],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1824162","IND":"D","LAT":"39.85102044","LNG":"-84.2004084688818","OutageTime":"11/29/2026 05:34 PM","TOTALCUSTS":"73"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.239917,39.805301],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1824175","IND":"D","LAT":"39.80530088","LNG":"-84.2399170886151","OutageTime":"11/29/2026 06:19 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.790914,39.407219],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"null","INCIDENTID":"1824176","IND":"D","LAT":"39.40721865","LNG":"-83.7909135344976","OutageTime":"11/29/2026 06:44 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"79","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.375953,39.879101],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1824150","IND":"D","LAT":"39.87910054","LNG":"-84.375952535045","OutageTime":"11/29/2026 05:23 PM","TOTALCUSTS":"5"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.202097,39.849748],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1824162","IND":"D","LAT":"39.84974774","LNG":"-84.2020970868024","OutageTime":"11/29/2026 05:34 PM","TOTALCUSTS":"73"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.241604,39.804028],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1824175","IND":"D","LAT":"39.80402818","LNG":"-84.2416044961889","OutageTime":"11/29/2026 06:19 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

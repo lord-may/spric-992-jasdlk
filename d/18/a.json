@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.089747,46.732452],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":23,"DATEOFF":1796054279000,"ETR":1796066100000,"LOCATION":"Superior","ORDERID":"JE.2611.001950","STATUS":"New Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.089747,46.732452],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":23,"DATEOFF":1796054279000,"ETR":1796066100000,"LOCATION":"Superior","ORDERID":"JE.2611.001950","STATUS":"New Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.056209,46.828244],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":13,"DATEOFF":1796054943000,"ETR":1796062500000,"LOCATION":"Duluth - Congdon Park","ORDERID":"JE.2611.001953","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.504002,46.815144],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796054994000,"ETR":1796066100000,"LOCATION":"Powers Township","ORDERID":"JE.2611.001956","STATUS":"Assigned"},"type":"Feature"}
 ]}

@@ -1,6 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.089747,46.732452],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":23,"DATEOFF":1796054279000,"ETR":1796066100000,"LOCATION":"Superior","ORDERID":"JE.2611.001950","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.204652,47.04008],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796057700000,"ETR":1796065200000,"LOCATION":"Whiteface Reservoir","ORDERID":"JE.2611.001965","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.119857,46.708724],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1796057753000,"ETR":1796068800000,"LOCATION":"Superior","ORDERID":"JE.2611.001966","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-93.918909,46.464605],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796058420000,"ETR":1796069700000,"LOCATION":"Deerwood Township","ORDERID":"JE.2611.001967","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.204652,47.04008],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796057700000,"ETR":1796068800000,"LOCATION":"Whiteface Reservoir","ORDERID":"JE.2611.001965","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.918909,46.464605],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796058420000,"ETR":1796069700000,"LOCATION":"Deerwood Township","ORDERID":"JE.2611.001967","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.651549,46.284474],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":8,"DATEOFF":1796063504000,"ETR":1796071500000,"LOCATION":"Bruno Township,Bruno","ORDERID":"JE.2611.001970","STATUS":"Assigned"},"type":"Feature"}
 ]}

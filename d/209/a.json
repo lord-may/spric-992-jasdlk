@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.407753,44.043601],"type":"Point"},"properties":{"causeGroup":"Under Investigation","crewAssigned":true,"id":"485745","nbrOut":1,"planned":false,"timeOff":1796046905000},"type":"Feature"},
 {"geometry":{"coordinates":[-92.488458,44.178261],"type":"Point"},"properties":{"causeGroup":"Under Investigation","crewAssigned":true,"id":"485748","nbrOut":1,"planned":false,"timeOff":1796052414000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.174155,44.066152],"type":"Point"},"properties":{"causeGroup":"Under Investigation","crewAssigned":true,"id":"485750","nbrOut":2,"planned":false,"timeOff":1796052841000},"type":"Feature"}
+{"geometry":{"coordinates":[-92.174155,44.066152],"type":"Point"},"properties":{"causeGroup":"Under Investigation","crewAssigned":true,"id":"485750","nbrOut":2,"planned":false,"timeOff":1796052841000},"type":"Feature"},
+{"geometry":{"coordinates":[-92.226347,44.404485],"type":"Point"},"properties":{"causeGroup":"Planned Outage Maintenance/Construction ","crewAssigned":true,"id":"485752","nbrOut":1,"planned":false,"timeOff":1796056460000},"type":"Feature"},
+{"geometry":{"coordinates":[-92.519737,44.124177],"type":"Point"},"properties":{"causeGroup":"Under Investigation","crewAssigned":false,"id":"485753","nbrOut":1,"planned":false,"timeOff":1796056765317},"type":"Feature"}
 ]}

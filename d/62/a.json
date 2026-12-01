@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-93.442962,46.734999],"type":"Point"},"properties":{"cause":"111 Maintenance, OH","crewAssigned":true,"id":"415676","nbrOut":12,"planned":false,"timeOff":1796137837000},"type":"Feature"},
-{"geometry":{"coordinates":[-93.372966,46.620898],"type":"Point"},"properties":{"crewAssigned":false,"id":"416027","nbrOut":1,"planned":false,"timeOff":1796141162000},"type":"Feature"},
-{"geometry":{"coordinates":[-93.461081,46.57742],"type":"Point"},"properties":{"crewAssigned":false,"id":"416028","nbrOut":151,"planned":false,"timeOff":1796141162000},"type":"Feature"}
+{"geometry":{"coordinates":[-93.461081,46.57742],"type":"Point"},"properties":{"crewAssigned":true,"id":"416028","nbrOut":153,"planned":false,"timeOff":1796141162000},"type":"Feature"}
 ]}

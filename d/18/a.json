@@ -4,5 +4,7 @@
 {"geometry":{"coordinates":[-92.422419,46.655596],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796134713000,"ETR":1796142600000,"LOCATION":"Carlton","ORDERID":"JE.2612.000004","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.272072,47.805113],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796134837000,"ETR":1796146200000,"LOCATION":"Tower","ORDERID":"JE.2612.000005","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-94.618691,45.87121],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796136340000,"ETR":1796148000000,"LOCATION":"Swanville Township","ORDERID":"JE.2612.000007","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.001248,46.845313],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796136677000,"ETR":1796144400000,"LOCATION":"Duluth - Northshore","ORDERID":"JE.2612.000008","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.058951,46.827024],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":4,"DATEOFF":1796137832000,"ETR":1796145300000,"LOCATION":"Duluth - Congdon Park","ORDERID":"JE.2612.000013","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.060377,46.822787],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796138245000,"ETR":1796146200000,"LOCATION":"Duluth - Congdon Park","ORDERID":"JE.2612.000014","STATUS":"New Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.059234,46.822779],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796138263000,"ETR":1796146200000,"LOCATION":"Duluth - Congdon Park","ORDERID":"JE.2612.000015","STATUS":"New Outage"},"type":"Feature"}
 ]}

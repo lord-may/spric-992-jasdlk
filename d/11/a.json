@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":null,"properties":{"TotalOut":"36","UMTime":"","UMessage":""},"type":"Feature"},
+{"geometry":null,"properties":{"TotalOut":"37","UMTime":"","UMessage":""},"type":"Feature"},
 {"geometry":{"coordinates":[-86.238618,39.82341],"type":"Point"},"properties":{"CustAffected":"1","Etr":"","IncidentId":"6aeddc966ca1027b7ab349c0","Lat":"39.82341009991375","Long":"-86.2386183","OutageStart":"11/07/2026 02:06 PM","outageType":"PLANNED_OUTAGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-86.117262,39.790675],"type":"Point"},"properties":{"CustAffected":"14","Etr":"","IncidentId":"6afcb1e4d0269b69cdc274a2","Lat":"39.790674514138914","Long":"-86.11726231140366","OutageStart":"11/23/2026 10:14 AM","outageType":"PLANNED_OUTAGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-86.04312,39.723434],"type":"Point"},"properties":{"CustAffected":"5","Etr":"","IncidentId":"6afe207ad0269b69cdc9418d","Lat":"39.72343375768574","Long":"-86.04311984247587","OutageStart":"11/23/2026 11:36 AM","outageType":"PLANNED_OUTAGE"},"type":"Feature"},
@@ -9,5 +9,6 @@
 {"geometry":{"coordinates":[-86.640135,39.498911],"type":"Point"},"properties":{"CustAffected":"1","Etr":"12/01/2026 11:00 AM","IncidentId":"6b0ea59bf589c320fb362b10","Lat":"39.498910700786446","Long":"-86.6401346","OutageStart":"12/01/2026 05:46 AM","outageType":"OUTAGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-86.18,39.75],"type":"Point"},"properties":{"CustAffected":"1","Etr":"","IncidentId":"6b0ebe34f589c320fb37efac","Lat":"39.75","Long":"-86.18","OutageStart":"12/01/2026 07:31 AM","outageType":"OUTAGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-86.122281,39.652697],"type":"Point"},"properties":{"CustAffected":"1","Etr":"12/01/2026 01:00 PM","IncidentId":"6b0ec096f589c320fb384695","Lat":"39.65269689797849","Long":"-86.1222807","OutageStart":"12/01/2026 07:41 AM","outageType":"OUTAGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-86.06133,39.75952],"type":"Point"},"properties":{"CustAffected":"8","Etr":"12/01/2026 01:00 PM","IncidentId":"6b0ec147f589c320fb384735","Lat":"39.759519848195275","Long":"-86.06132982806116","OutageStart":"12/01/2026 07:44 AM","outageType":"OUTAGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-86.06133,39.75952],"type":"Point"},"properties":{"CustAffected":"8","Etr":"12/01/2026 01:00 PM","IncidentId":"6b0ec147f589c320fb384735","Lat":"39.759519848195275","Long":"-86.06132982806116","OutageStart":"12/01/2026 07:44 AM","outageType":"OUTAGE"},"type":"Feature"},
+{"geometry":{"coordinates":[-86.268649,39.791484],"type":"Point"},"properties":{"CustAffected":"1","Etr":"12/01/2026 02:00 PM","IncidentId":"6b0ecda1f589c320fb39376b","Lat":"39.79148380108744","Long":"-86.2686495","OutageStart":"12/01/2026 08:36 AM","outageType":"OUTAGE"},"type":"Feature"}
 ]}

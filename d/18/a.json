@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.076046,46.714012],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796133772000,"ETR":1796152500000,"LOCATION":"Superior","ORDERID":"JE.2612.000001","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.422419,46.655596],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796134713000,"ETR":1796149800000,"LOCATION":"Carlton","ORDERID":"JE.2612.000004","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.602886,46.866549],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":21,"DATEOFF":1796150826000,"ETR":1796158800000,"LOCATION":"Brookston","ORDERID":"JE.2612.000038","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.602886,46.866549],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":21,"DATEOFF":1796150826000,"ETR":1796158800000,"LOCATION":"Brookston","ORDERID":"JE.2612.000038","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.490269,46.330785],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1796151164000,"ETR":1796162400000,"LOCATION":"Sylvan Township,Pillager","ORDERID":"JE.2612.000039","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.6371,45.914887],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":22,"DATEOFF":1796151561000,"ETR":1796163300000,"LOCATION":"Swanville","ORDERID":"JE.2612.000042","STATUS":"Assigned"},"type":"Feature"}
 ]}

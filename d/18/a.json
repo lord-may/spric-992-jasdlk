@@ -1,6 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.0592,46.713421],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796221654000,"ETR":1796233500000,"LOCATION":"Superior","ORDERID":"JE.2612.000078","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.072005,46.80812],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":108,"DATEOFF":1796223423000,"ETR":1796230800000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000090","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-95.097682,46.627271],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796223497000,"ETR":1796235300000,"LOCATION":"Sebeka","ORDERID":"JE.2612.000096","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.633771,46.693569],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796224169000,"ETR":1796231700000,"LOCATION":"Perch Lake Township","ORDERID":"JE.2612.000101","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.633771,46.693569],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796224169000,"ETR":1796231700000,"LOCATION":"Perch Lake Township","ORDERID":"JE.2612.000101","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.060059,46.825586],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":6,"DATEOFF":1796225165000,"ETR":1796232600000,"LOCATION":"Duluth - Congdon Park","ORDERID":"JE.2612.000102","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.173246,46.788912],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796225300000,"ETR":1796233500000,"LOCATION":"Duluth - Piedmont Heights","ORDERID":"JE.2612.000103","STATUS":"Assigned"},"type":"Feature"}
 ]}

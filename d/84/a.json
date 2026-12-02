@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-98.718184,39.070625],"type":"Point"},"properties":{"cause":"MAINTENANCE                   ","crewAssigned":true,"id":"286767","nbrOut":1,"planned":false,"timeOff":1796236428000},"type":"Feature"}
+{"geometry":{"coordinates":[-98.718184,39.070625],"type":"Point"},"properties":{"cause":"MAINTENANCE                   ","crewAssigned":true,"id":"286767","nbrOut":1,"planned":false,"timeOff":1796236428000},"type":"Feature"},
+{"geometry":{"coordinates":[-98.156072,39.698041],"type":"Point"},"properties":{"cause":"SWITCHING OUTAGE              ","crewAssigned":false,"id":"286791","nbrOut":48,"planned":false,"timeOff":1796240645000},"type":"Feature"}
 ]}

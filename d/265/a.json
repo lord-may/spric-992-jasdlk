@@ -1,4 +1,11 @@
 {"type":"FeatureCollection","features":[
+{"geometry":{"coordinates":[-100.43,41.29],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-100.45,41.31],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-100.49,41.35],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-100.49,41.37],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-100.51,41.37],"type":"Point"},"properties":{"affected":3,"status":"outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-100.53,41.37],"type":"Point"},"properties":{"affected":2,"status":"outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-100.53,41.39],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-100.91,41.63],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-100.93,41.63],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-100.95,41.61],"type":"Point"},"properties":{"affected":2,"status":"outage"},"type":"Feature"},
@@ -59,6 +66,5 @@
 {"geometry":{"coordinates":[-101.37,41.53],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-101.37,41.57],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-101.37,41.59],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-101.39,41.61],"type":"Point"},"properties":{"affected":3,"status":"outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-99.93,41.63],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-101.39,41.61],"type":"Point"},"properties":{"affected":3,"status":"outage"},"type":"Feature"}
 ]}

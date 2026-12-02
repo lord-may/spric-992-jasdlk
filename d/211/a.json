@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-85.656612,39.406203],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":2,"customersOutNow":2,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T09:05:15.817-05:00","outageName":"FUS_F4-17-45-P3","outagePoint":{"lat":39.40620251342732,"lng":-85.65661240082446},"outageRecID":"2026-12-02-0007","outageStartTime":"2026-12-02T09:02:43-05:00","outageWorkStatus":"","streetsAffected":null,"verified":true},"type":"Feature"},
+{"geometry":{"coordinates":[-85.456051,39.624896],"type":"Point"},"properties":{"cause":null,"code":null,"crewAssigned":true,"customersOutInitially":1,"customersOutNow":1,"customersRestored":0,"estimatedTimeOfRestoral":null,"isPlanned":false,"outageEndTime":null,"outageModifiedTime":"2026-12-02T09:10:17.413-05:00","outageName":"821645","outagePoint":{"lat":39.62489563419835,"lng":-85.45605130362662},"outageRecID":"2026-12-02-0008","outageStartTime":"2026-12-02T09:06:39-05:00","outageWorkStatus":"","streetsAffected":null,"verified":false},"type":"Feature"}
 ]}

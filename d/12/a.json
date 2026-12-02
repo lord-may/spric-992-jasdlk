@@ -17,13 +17,15 @@
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"PREBLE","TotOut":"8"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"SHELBY","TotOut":"4"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"5","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.124457,40.309718],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/02/2026 06:00 PM","INCIDENTID":"1824633","IND":"D","LAT":"40.30971846","LNG":"-84.1244567737988","OutageTime":"12/02/2026 04:30 PM","TOTALCUSTS":"4"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.560481,39.663649],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/02/2026 07:00 PM","INCIDENTID":"1824634","IND":"D","LAT":"39.66364896","LNG":"-83.5604805246716","OutageTime":"12/02/2026 04:38 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"13","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.128263,40.30687],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/02/2026 06:00 PM","INCIDENTID":"1824633","IND":"D","LAT":"40.30687046","LNG":"-84.1282629388283","OutageTime":"12/02/2026 04:30 PM","TOTALCUSTS":"4"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.564248,39.660801],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/02/2026 07:00 PM","INCIDENTID":"1824634","IND":"D","LAT":"39.66080096","LNG":"-83.5642480998442","OutageTime":"12/02/2026 04:38 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.616765,39.708823],"type":"Point"},"properties":{"COUNTY":"PREBLE","EstimateTime":"12/02/2026 07:00 PM","INCIDENTID":"1824635","IND":"D","LAT":"39.70882266","LNG":"-84.6167653803924","OutageTime":"12/02/2026 04:53 PM","TOTALCUSTS":"7"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.614195,39.707957],"type":"Point"},"properties":{"COUNTY":"PREBLE","EstimateTime":"12/02/2026 07:00 PM","INCIDENTID":"1824637","IND":"D","LAT":"39.70795727","LNG":"-84.6141949116861","OutageTime":"12/02/2026 04:59 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

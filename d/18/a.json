@@ -1,4 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.09112,46.732476],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":29,"DATEOFF":1796221150000,"ETR":1796232600000,"LOCATION":"Superior","ORDERID":"JE.2612.000074","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.0592,46.713421],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796221654000,"ETR":1796233500000,"LOCATION":"Superior","ORDERID":"JE.2612.000078","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.0592,46.713421],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796221654000,"ETR":1796233500000,"LOCATION":"Superior","ORDERID":"JE.2612.000078","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.945855,46.485564],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796222761000,"ETR":1796234400000,"LOCATION":"Crosby","ORDERID":"JE.2612.000084","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.072005,46.80812],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":108,"DATEOFF":1796223423000,"ETR":1796230800000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000090","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-95.097682,46.627271],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796223497000,"ETR":1796235300000,"LOCATION":"Sebeka","ORDERID":"JE.2612.000096","STATUS":"Assigned"},"type":"Feature"}
 ]}

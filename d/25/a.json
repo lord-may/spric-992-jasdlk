@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.460183,44.69672],"type":"Point"},"properties":{"comment":"Minnesota Valley Electric crews are upgrading the power transformer that serves you.  Power is expected to be out for approximately 1 hour.  Crews will work as quickly and safely as possible.  Thank you for your patience.","crewAssigned":true,"estimateTime":1796230765367,"id":"284164","nbrOut":1,"planned":true,"timeOff":1796223564601},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-93.403248,44.731805],[-93.403194,44.732577],[-93.403347,44.732641],[-93.403248,44.731805]]],"type":"Polygon"},{"coordinates":[-93.403257,44.732341],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Minnesota Valley Electric crews are upgrading the power transformer that serves you.  Crews are estimating the outage to last approximately 30 minutes.  They will work as quickly and safely as possible to restore your service.  Thank you for your patience.","crewAssigned":true,"estimateTime":1796230945219,"id":"284165","nbrOut":3,"planned":true,"timeOff":1796223649000},"type":"Feature"}
 ]}

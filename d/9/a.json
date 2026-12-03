@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-87.2862,38.7824],"type":"Point"},"properties":{"convexHull":[{"lat":38.7824,"lng":-87.2862}],"customersAffectedNumber":1,"deviceLatitudeLocation":38.7824,"deviceLongitudeLocation":-87.2862,"outageCause":"unplanned","sourceEventNumber":"20261203000039"},"type":"Feature"}
+{"geometry":{"coordinates":[-87.2862,38.7824],"type":"Point"},"properties":{"convexHull":[{"lat":38.7824,"lng":-87.2862}],"customersAffectedNumber":1,"deviceLatitudeLocation":38.7824,"deviceLongitudeLocation":-87.2862,"outageCause":"unplanned","sourceEventNumber":"20261203000039"},"type":"Feature"},
+{"geometry":{"coordinates":[-86.589,39.2141],"type":"Point"},"properties":{"convexHull":[{"lat":39.2141,"lng":-86.589},{"lat":39.2147,"lng":-86.5852},{"lat":39.2142,"lng":-86.5861},{"lat":39.2133,"lng":-86.5879}],"customersAffectedNumber":27,"deviceLatitudeLocation":39.2141,"deviceLongitudeLocation":-86.589,"outageCause":"planned","sourceEventNumber":"20261203000047"},"type":"Feature"}
 ]}

@@ -4,7 +4,7 @@
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLINTON","TotOut":"4"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
@@ -23,8 +23,7 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"14","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.122637,40.31108],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/03/2026 02:00 PM","INCIDENTID":"1824696","IND":"D","LAT":"40.31108016","LNG":"-84.122636951144","OutageTime":"12/03/2026 08:27 AM","TOTALCUSTS":"9"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.085671,39.610074],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/03/2026 03:00 PM","INCIDENTID":"1824736","IND":"D","LAT":"39.61007352","LNG":"-84.0856705047044","OutageTime":"12/03/2026 11:07 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.894562,39.451325],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"12/03/2026 03:00 PM","INCIDENTID":"1824743","IND":"D","LAT":"39.4513254","LNG":"-83.8945622800259","OutageTime":"12/03/2026 11:25 AM","TOTALCUSTS":"4"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"10","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.123172,40.31068],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/03/2026 02:00 PM","INCIDENTID":"1824696","IND":"D","LAT":"40.31067966","LNG":"-84.1231721931013","OutageTime":"12/03/2026 08:27 AM","TOTALCUSTS":"9"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.0862,39.609673],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/03/2026 03:00 PM","INCIDENTID":"1824736","IND":"D","LAT":"39.60967302","LNG":"-84.0861998668769","OutageTime":"12/03/2026 11:07 AM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

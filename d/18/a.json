@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.231173,46.655503],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796306109000,"ETR":1796320800000,"LOCATION":"Duluth - Fond Du Lac","ORDERID":"JE.2612.000152","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.082901,46.809568],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796308582000,"ETR":1796323500000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000158","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-94.267152,46.506101],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796321502000,"ETR":1796333400000,"LOCATION":"Nisswa","ORDERID":"JE.2612.000196","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-93.946406,46.480988],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1796324124000,"ETR":1796335200000,"LOCATION":"Crosby","ORDERID":"JE.2612.000200","STATUS":"New Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-94.267152,46.506101],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796321502000,"ETR":1796333400000,"LOCATION":"Nisswa","ORDERID":"JE.2612.000196","STATUS":"Assigned"},"type":"Feature"}
 ]}

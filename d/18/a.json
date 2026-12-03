@@ -1,7 +1,8 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.231173,46.655503],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796306109000,"ETR":1796313600000,"LOCATION":"Duluth - Fond Du Lac","ORDERID":"JE.2612.000152","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-94.642643,46.345516],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796307462000,"ETR":1796319000000,"LOCATION":"May Township","ORDERID":"JE.2612.000155","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-95.041558,46.164298],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":4,"DATEOFF":1796307904000,"ETR":1796319000000,"LOCATION":"Eagle Bend","ORDERID":"JE.2612.000156","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-93.272169,48.59449],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796308688000,"ETR":1796319900000,"LOCATION":"Rainy Lake","ORDERID":"JE.2612.000157","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.082901,46.809568],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796308582000,"ETR":1796316300000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000158","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.082901,46.809568],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796308582000,"ETR":1796316300000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000158","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.151774,46.893083],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796309889000,"ETR":1796318100000,"LOCATION":"Rice Lake","ORDERID":"JE.2612.000162","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.213064,46.690353],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":26,"DATEOFF":1796310004000,"ETR":1796318100000,"LOCATION":"Duluth - Morgan Park","ORDERID":"JE.2612.000164","STATUS":"Assigned"},"type":"Feature"}
 ]}

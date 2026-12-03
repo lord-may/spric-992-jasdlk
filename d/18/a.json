@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.231173,46.655503],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796306109000,"ETR":1796317200000,"LOCATION":"Duluth - Fond Du Lac","ORDERID":"JE.2612.000152","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.231173,46.655503],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796306109000,"ETR":1796320800000,"LOCATION":"Duluth - Fond Du Lac","ORDERID":"JE.2612.000152","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.082901,46.809568],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796308582000,"ETR":1796319900000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000158","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.213064,46.690353],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":26,"DATEOFF":1796310004000,"ETR":1796318100000,"LOCATION":"Duluth - Morgan Park","ORDERID":"JE.2612.000164","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.213064,46.690353],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":26,"DATEOFF":1796310004000,"ETR":1796318100000,"LOCATION":"Duluth - Morgan Park","ORDERID":"JE.2612.000164","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.793156,46.429455],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796314738000,"ETR":1796322600000,"LOCATION":"Moose Lake Township","ORDERID":"JE.2612.000167","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.363668,45.852001],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796315400000,"ETR":1796327100000,"LOCATION":"Swan River Township","ORDERID":"JE.2612.000168","STATUS":"Assigned"},"type":"Feature"}
 ]}

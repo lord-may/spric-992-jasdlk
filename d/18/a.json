@@ -1,9 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.231173,46.655503],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796306109000,"ETR":1796320800000,"LOCATION":"Duluth - Fond Du Lac","ORDERID":"JE.2612.000152","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.082901,46.809568],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796308582000,"ETR":1796323500000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000158","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.213064,46.690353],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":26,"DATEOFF":1796310004000,"ETR":1796325300000,"LOCATION":"Duluth - Morgan Park","ORDERID":"JE.2612.000164","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.793156,46.429455],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796314738000,"ETR":1796322600000,"LOCATION":"Moose Lake Township","ORDERID":"JE.2612.000167","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.35755,46.706442],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796315403000,"ETR":1796323500000,"LOCATION":"Thomson Township","ORDERID":"JE.2612.000169","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-94.757967,47.000123],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796317503000,"ETR":1796328900000,"LOCATION":"Akeley Township","ORDERID":"JE.2612.000182","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.597912,46.843412],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":3,"DATEOFF":1796319007000,"ETR":1796327100000,"LOCATION":"Stoney Brook Township","ORDERID":"JE.2612.000190","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.597912,46.843412],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":3,"DATEOFF":1796319007000,"ETR":1796327100000,"LOCATION":"Stoney Brook Township","ORDERID":"JE.2612.000190","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.358291,46.70651],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":6,"DATEOFF":1796320305000,"ETR":1796328000000,"LOCATION":"Thomson Township","ORDERID":"JE.2612.000194","STATUS":"Assigned"},"type":"Feature"}
 ]}

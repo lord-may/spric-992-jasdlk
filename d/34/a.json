@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-98.782459,38.378352],"type":"Point"},"properties":{"cause":"190 Other - planned","crewAssigned":true,"id":"450430","nbrOut":4,"planned":true,"timeOff":1796308702000},"type":"Feature"},
 {"geometry":{"coordinates":[-101.734386,38.581745],"type":"Point"},"properties":{"cause":"110 Maintenance","crewAssigned":true,"id":"450432","nbrOut":6,"planned":true,"timeOff":1796310136580},"type":"Feature"},
-{"geometry":{"coordinates":[-100.994057,37.924233],"type":"Point"},"properties":{"cause":"110 Maintenance","crewAssigned":true,"id":"450433","nbrOut":1,"planned":true,"timeOff":1796310877000},"type":"Feature"}
+{"geometry":{"coordinates":[-100.994057,37.924233],"type":"Point"},"properties":{"cause":"110 Maintenance","crewAssigned":true,"id":"450433","nbrOut":1,"planned":true,"timeOff":1796310877000},"type":"Feature"},
+{"geometry":{"coordinates":[-101.222499,38.486614],"type":"Point"},"properties":{"cause":"730 Fire","crewAssigned":true,"id":"450434","nbrOut":1,"planned":false,"timeOff":1796313728000},"type":"Feature"}
 ]}

@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-85.693331,44.699747],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796418900000,"id":"445266","nbrOut":2,"planned":false,"timeOff":1796407281243},"type":"Feature"},
-{"geometry":{"coordinates":[-85.779893,44.791424],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796418900000,"id":"445267","nbrOut":1,"planned":false,"timeOff":1796407442748},"type":"Feature"}
+{"geometry":{"coordinates":[-85.779893,44.791424],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796418900000,"id":"445267","nbrOut":1,"planned":false,"timeOff":1796407442748},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-85.826345,44.433062],[-85.824153,44.434134],[-85.826183,44.435032],[-85.829462,44.435153],[-85.834232,44.435076],[-85.826345,44.433062]]],"type":"Polygon"},{"coordinates":[-85.828294,44.434358],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"We are aware of your outage.  A crew has been dispatched.  We hope to have the power restored as safely and quickly as possible.  Thank you for your patience.","crewAssigned":true,"estimateTime":1796419800000,"id":"445275","nbrOut":14,"planned":false,"timeOff":1796408251000},"type":"Feature"}
 ]}

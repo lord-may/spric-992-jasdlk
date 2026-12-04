@@ -1,4 +1,5 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-100.373923,38.937452],"type":"Point"},"properties":{"cause":"Maintenance","crewAssigned":true,"id":"292425","nbrOut":1,"timeOff":1796410260000},"type":"Feature"},
-{"geometry":{"coordinates":[-99.308072,39.218484],"type":"Point"},"properties":{"cause":"Planned Outage","crewAssigned":true,"id":"292426","nbrOut":1,"timeOff":1796411129000},"type":"Feature"}
+{"geometry":{"coordinates":[-99.308072,39.218484],"type":"Point"},"properties":{"cause":"Planned Outage","crewAssigned":true,"id":"292426","nbrOut":1,"timeOff":1796411129000},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-99.197894,39.160438],[-99.193734,39.189853],[-99.202358,39.185669],[-99.203769,39.175147],[-99.202268,39.163537],[-99.197894,39.160438]]],"type":"Polygon"},{"coordinates":[-99.199169,39.175989],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Material or equipment fault/failure","crewAssigned":true,"id":"292427","nbrOut":6,"timeOff":1796414497946},"type":"Feature"}
 ]}

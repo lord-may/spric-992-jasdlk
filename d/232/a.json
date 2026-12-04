@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-102.555506,43.0234],"type":"Point"},"properties":{"affectedAreas":[{"extension":{"OutageDetailAttribute1":null,"OutageDetailAttribute2":null},"lat":43.02340024,"location":"PINE RIDGE","locationType":1,"lon":-102.5555059,"zipCode":"57770"}],"affectedCount":1,"crewStatus":"Incident is unassigned","description":"No Reason Assigned","endTime":"12/4/2026 11:00:00 AM","extension":{"OutageAttribute1":"Utility","OutageAttribute2":null,"OutageAttribute3":null,"OutageAttribute4":null,"OutageAttribute5":null},"incidentId":"INC 0003089-1","lat":43.02340024,"location":"PINE RIDGE","locationType":1,"lon":-102.5555059,"name":null,"notes":"Utility","outageType":2,"restorationTime":"11:00","serviceType":1,"startTime":"12/04/2026 10:45:00","status":1,"zipCode":"57770"},"type":"Feature"}
 ]}

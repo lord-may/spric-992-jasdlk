@@ -19,11 +19,10 @@
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"SHELBY","TotOut":"16"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"SHELBY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"17","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.544047,39.360708],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/05/2026 01:00 AM","INCIDENTID":"1824885","IND":"D","LAT":"39.36070778","LNG":"-83.5440472710579","OutageTime":"12/04/2026 02:09 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.172008,40.301784],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/04/2026 11:00 PM","INCIDENTID":"1824930","IND":"D","LAT":"40.30178397","LNG":"-84.1720083362126","OutageTime":"12/04/2026 07:59 PM","TOTALCUSTS":"16"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.544047,39.360708],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/05/2026 01:00 AM","INCIDENTID":"1824885","IND":"D","LAT":"39.36070778","LNG":"-83.5440472710579","OutageTime":"12/04/2026 02:09 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

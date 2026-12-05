@@ -8,10 +8,10 @@
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"GREENE","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"GREENE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HARDIN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"LOGAN","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,6 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"2","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.740674,40.371315],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/05/2026 12:00 PM","INCIDENTID":"1824988","IND":"D","LAT":"40.37131528","LNG":"-83.740674027404","OutageTime":"12/05/2026 08:40 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.045887,39.719554],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/05/2026 12:00 PM","INCIDENTID":"1824995","IND":"D","LAT":"39.71955408","LNG":"-84.0458865869002","OutageTime":"12/05/2026 09:55 AM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"0","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.108159,39.714737],"type":"Point"},"properties":{"EstimateTime":"12/05/2026 02:00 PM","INCIDENTID":"1825001","IND":"D","LAT":"39.7147365","LNG":"-84.1081586652226","OutageTime":"12/05/2026 11:08 AM","TOTALCUSTS":"9"},"type":"Feature"}
 ]}

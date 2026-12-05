@@ -3,7 +3,7 @@
 {"geometry":null,"properties":{"County":"BROWN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLARK","TotOut":"197"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLARK","TotOut":"290"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
@@ -23,10 +23,11 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"198","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.561811,39.662643],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/05/2026 07:00 AM","INCIDENTID":"1824965","IND":"D","LAT":"39.66264326","LNG":"-83.5618109496544","OutageTime":"12/05/2026 04:33 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.622993,39.837791],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 11:00 AM","INCIDENTID":"1824972","IND":"D","LAT":"39.83779079","LNG":"-83.6229927025472","OutageTime":"12/05/2026 05:56 AM","TOTALCUSTS":"5"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.623948,39.833349],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 11:00 AM","INCIDENTID":"1824973","IND":"D","LAT":"39.83334877","LNG":"-83.6239481661621","OutageTime":"12/05/2026 05:59 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.623449,39.835972],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"null","INCIDENTID":"1824974","IND":"D","LAT":"39.83597186","LNG":"-83.6234488435381","OutageTime":"12/05/2026 06:00 AM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.623674,39.837591],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"null","INCIDENTID":"1824977","IND":"D","LAT":"39.83759123","LNG":"-83.6236737876401","OutageTime":"12/05/2026 05:56 AM","TOTALCUSTS":"189"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"291","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.558856,39.664877],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/05/2026 07:00 AM","INCIDENTID":"1824965","IND":"D","LAT":"39.66487716","LNG":"-83.5588557578784","OutageTime":"12/05/2026 04:33 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.620985,39.835583],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 11:00 AM","INCIDENTID":"1824973","IND":"D","LAT":"39.83558267","LNG":"-83.6209850753971","OutageTime":"12/05/2026 05:56 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.620029,39.840025],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 11:00 AM","INCIDENTID":"1824978","IND":"D","LAT":"39.84002469","LNG":"-83.6200294053008","OutageTime":"12/05/2026 05:56 AM","TOTALCUSTS":"7"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.627453,39.835501],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 10:00 AM","INCIDENTID":"1824979","IND":"D","LAT":"39.83550105","LNG":"-83.6274526176294","OutageTime":"12/05/2026 06:06 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.616532,39.839107],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 10:00 AM","INCIDENTID":"1824981","IND":"D","LAT":"39.83910713","LNG":"-83.6165320052857","OutageTime":"12/05/2026 06:06 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.620985,39.835583],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 10:00 AM","INCIDENTID":"1824982","IND":"D","LAT":"39.83558267","LNG":"-83.6209850753971","OutageTime":"12/05/2026 05:56 AM","TOTALCUSTS":"280"},"type":"Feature"}
 ]}

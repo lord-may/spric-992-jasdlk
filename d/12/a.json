@@ -3,7 +3,7 @@
 {"geometry":null,"properties":{"County":"BROWN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLARK","TotOut":"192"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLARK","TotOut":"190"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
@@ -23,12 +23,10 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"196","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.562729,39.661949],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/05/2026 12:00 PM","INCIDENTID":"1824965","IND":"D","LAT":"39.66194906","LNG":"-83.5627292961028","OutageTime":"12/05/2026 04:33 AM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.631337,39.832573],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 09:00 AM","INCIDENTID":"1824979","IND":"D","LAT":"39.83257295","LNG":"-83.6313365045362","OutageTime":"12/05/2026 06:06 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.620416,39.836179],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 09:00 AM","INCIDENTID":"1824981","IND":"D","LAT":"39.83617903","LNG":"-83.6204161119009","OutageTime":"12/05/2026 06:06 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.624869,39.832655],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 11:00 AM","INCIDENTID":"1824982","IND":"D","LAT":"39.83265457","LNG":"-83.6248689672764","OutageTime":"12/05/2026 05:56 AM","TOTALCUSTS":"189"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.61962,39.837981],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 10:00 AM","INCIDENTID":"1824985","IND":"D","LAT":"39.83798071","LNG":"-83.6196200808172","OutageTime":"12/05/2026 06:32 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.266347,39.975386],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/05/2026 10:00 AM","INCIDENTID":"1824986","IND":"D","LAT":"39.97538567","LNG":"-84.2663471819685","OutageTime":"12/05/2026 07:50 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.180202,40.059867],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/05/2026 01:00 PM","INCIDENTID":"1824987","IND":"D","LAT":"40.05986668","LNG":"-84.1802019841278","OutageTime":"12/05/2026 07:56 AM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"194","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.55955,39.664352],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/05/2026 12:00 PM","INCIDENTID":"1824965","IND":"D","LAT":"39.66435206","LNG":"-83.5595504045509","OutageTime":"12/05/2026 04:33 AM","TOTALCUSTS":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.621682,39.835058],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 11:00 AM","INCIDENTID":"1824982","IND":"D","LAT":"39.83505757","LNG":"-83.621681578804","OutageTime":"12/05/2026 05:56 AM","TOTALCUSTS":"189"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.616432,39.840384],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/05/2026 10:00 AM","INCIDENTID":"1824985","IND":"D","LAT":"39.84038371","LNG":"-83.6164324260192","OutageTime":"12/05/2026 06:32 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.263153,39.977789],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/05/2026 10:00 AM","INCIDENTID":"1824986","IND":"D","LAT":"39.97778867","LNG":"-84.2631526308578","OutageTime":"12/05/2026 07:50 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.177003,40.06227],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/05/2026 01:00 PM","INCIDENTID":"1824987","IND":"D","LAT":"40.06226968","LNG":"-84.1770031683787","OutageTime":"12/05/2026 07:56 AM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

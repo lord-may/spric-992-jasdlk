@@ -1,8 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.069793,36.591413],"type":"Point"},"properties":{"comment":"Verified.  Crew will be notified.","crewAssigned":true,"id":"400127","nbrOut":117,"timeOff":1796556046147},"type":"Feature"},
-{"geometry":{"coordinates":[-93.366228,36.668023],"type":"Point"},"properties":{"crewAssigned":true,"id":"400128","nbrOut":1,"timeOff":1796563763216},"type":"Feature"},
 {"geometry":{"geometries":[{"coordinates":[[[-93.329694,36.857538],[-93.323361,36.859752],[-93.323001,36.859881],[-93.324924,36.864215],[-93.329344,36.866838],[-93.329694,36.857538]]],"type":"Polygon"},{"coordinates":[-93.327044,36.861836],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Verified.  Crew will be notified.","crewAssigned":false,"id":"400131","nbrOut":9,"timeOff":1796566538255},"type":"Feature"},
 {"geometry":{"coordinates":[-93.291192,37.028313],"type":"Point"},"properties":{"comment":"Verified.  Crew will be notified.","crewAssigned":false,"id":"400132","nbrOut":1,"timeOff":1796567025745},"type":"Feature"},
-{"geometry":{"coordinates":[-92.345024,36.589487],"type":"Point"},"properties":{"crewAssigned":false,"id":"400133","nbrOut":1,"timeOff":1796567422292},"type":"Feature"},
-{"geometry":{"coordinates":[-93.35923,36.865624],"type":"Point"},"properties":{"comment":"Verified.  Crew will be notified.","crewAssigned":false,"id":"400134","nbrOut":1,"timeOff":1796567727752},"type":"Feature"}
+{"geometry":{"coordinates":[-93.35923,36.865624],"type":"Point"},"properties":{"comment":"Verified.  Crew will be notified.","crewAssigned":false,"id":"400134","nbrOut":1,"timeOff":1796567727752},"type":"Feature"},
+{"geometry":{"coordinates":[-92.997533,36.916289],"type":"Point"},"properties":{"comment":"Verified.  Crew will be notified.","crewAssigned":false,"id":"400135","nbrOut":1,"timeOff":1796568408517},"type":"Feature"},
+{"geometry":{"coordinates":[-93.225148,36.885055],"type":"Point"},"properties":{"crewAssigned":false,"id":"400136","nbrOut":1,"timeOff":1796568889431},"type":"Feature"}
 ]}

@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.585571,46.675659],"type":"Point"},"properties":{"CAUSE":"Vegetation","CUSTCOUNT":351,"DATEOFF":1796597478000,"ETR":1796608800000,"LOCATION":"North Carlton,Twin Lakes Township,Perch Lake Township","ORDERID":"JE.2612.000335","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.431517,46.683577],"type":"Point"},"properties":{"CAUSE":"Vegetation","CUSTCOUNT":20,"DATEOFF":1796597478000,"ETR":1796608800000,"LOCATION":"Twin Lakes Township,Cloquet,Carlton","ORDERID":"JE.2612.000362","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.637586,46.689065],"type":"Point"},"properties":{"CAUSE":"Vegetation","CUSTCOUNT":3,"DATEOFF":1796597785000,"ETR":1796608800000,"LOCATION":"Perch Lake Township","ORDERID":"JE.2612.000387","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.637586,46.689065],"type":"Point"},"properties":{"CAUSE":"Vegetation","CUSTCOUNT":3,"DATEOFF":1796597785000,"ETR":1796608800000,"LOCATION":"Perch Lake Township","ORDERID":"JE.2612.000387","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.008635,46.680214],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1796606007000,"ETR":1796616900000,"LOCATION":"Superior","ORDERID":"JE.2612.000432","STATUS":"New Outage"},"type":"Feature"}
 ]}

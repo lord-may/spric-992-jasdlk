@@ -10,7 +10,7 @@
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"GREENE","TotOut":"2"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HARDIN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"112"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"108"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
@@ -23,11 +23,10 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"116","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.235855,39.869435],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 06:00 AM","INCIDENTID":"1825097","IND":"D","LAT":"39.86943459","LNG":"-84.2358549212494","OutageTime":"12/06/2026 05:04 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.810237,39.461015],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"12/07/2026 06:00 AM","INCIDENTID":"1825124","IND":"D","LAT":"39.46101469","LNG":"-83.8102370251609","OutageTime":"12/06/2026 11:46 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.889703,39.764073],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/07/2026 06:00 AM","INCIDENTID":"1825129","IND":"D","LAT":"39.76407336","LNG":"-83.8897033203689","OutageTime":"12/07/2026 12:43 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.007062,39.813385],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/07/2026 08:00 AM","INCIDENTID":"1825130","IND":"D","LAT":"39.81338549","LNG":"-84.0070622686384","OutageTime":"12/07/2026 01:56 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.546756,39.365506],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/07/2026 07:00 AM","INCIDENTID":"1825133","IND":"D","LAT":"39.36550584","LNG":"-83.5467555992738","OutageTime":"12/07/2026 04:45 AM","TOTALCUSTS":"108"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.561106,39.362651],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/07/2026 08:00 AM","INCIDENTID":"1825155","IND":"D","LAT":"39.36265111","LNG":"-83.5611064713313","OutageTime":"12/07/2026 05:15 AM","TOTALCUSTS":"4"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"112","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.235087,39.870013],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 06:00 AM","INCIDENTID":"1825097","IND":"D","LAT":"39.87001309","LNG":"-84.2350871465547","OutageTime":"12/06/2026 05:04 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.809474,39.461593],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"12/07/2026 06:00 AM","INCIDENTID":"1825124","IND":"D","LAT":"39.46159319","LNG":"-83.8094741237346","OutageTime":"12/06/2026 11:46 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.888937,39.764652],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/07/2026 06:00 AM","INCIDENTID":"1825129","IND":"D","LAT":"39.76465186","LNG":"-83.888936812763","OutageTime":"12/07/2026 12:43 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.006295,39.813964],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/07/2026 08:00 AM","INCIDENTID":"1825130","IND":"D","LAT":"39.81396399","LNG":"-84.0062951688625","OutageTime":"12/07/2026 01:56 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.545994,39.366084],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/07/2026 07:00 AM","INCIDENTID":"1825133","IND":"D","LAT":"39.36608434","LNG":"-83.5459938226266","OutageTime":"12/07/2026 04:45 AM","TOTALCUSTS":"108"},"type":"Feature"}
 ]}

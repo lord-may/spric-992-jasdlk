@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"22"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,10 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"2"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"25","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.98712,39.327795],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/07/2026 06:00 PM","INCIDENTID":"1825164","IND":"D","LAT":"39.32779507","LNG":"-83.9871201121238","OutageTime":"12/07/2026 07:52 AM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.236063,39.811851],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 03:00 PM","INCIDENTID":"1825207","IND":"D","LAT":"39.81185104","LNG":"-84.2360629195804","OutageTime":"12/07/2026 11:13 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.255859,39.644292],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 03:00 PM","INCIDENTID":"1825208","IND":"D","LAT":"39.64429245","LNG":"-84.255859063472","OutageTime":"12/07/2026 11:16 AM","TOTALCUSTS":"20"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.188111,39.831357],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 02:00 PM","INCIDENTID":"1825224","IND":"D","LAT":"39.83135652","LNG":"-84.1881111464796","OutageTime":"12/07/2026 12:02 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.157439,40.409271],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/07/2026 03:00 PM","INCIDENTID":"1825230","IND":"D","LAT":"40.40927103","LNG":"-84.1574394420183","OutageTime":"12/07/2026 12:27 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"4","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.983946,39.330207],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/07/2026 06:00 PM","INCIDENTID":"1825164","IND":"D","LAT":"39.33020697","LNG":"-83.9839459407821","OutageTime":"12/07/2026 07:52 AM","TOTALCUSTS":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.184912,39.833768],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 02:00 PM","INCIDENTID":"1825224","IND":"D","LAT":"39.83376842","LNG":"-84.1849120354178","OutageTime":"12/07/2026 12:02 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.154211,40.411683],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/07/2026 03:00 PM","INCIDENTID":"1825230","IND":"D","LAT":"40.41168293","LNG":"-84.1542108916686","OutageTime":"12/07/2026 12:27 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

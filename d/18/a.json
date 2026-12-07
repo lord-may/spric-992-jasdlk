@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.354945,46.706431],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":9,"DATEOFF":1796675392000,"ETR":1796683500000,"LOCATION":"Thomson Township","ORDERID":"JE.2612.000517","STATUS":"New Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.354945,46.706431],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":9,"DATEOFF":1796675392000,"ETR":1796683500000,"LOCATION":"Thomson Township","ORDERID":"JE.2612.000517","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-91.745567,47.905652],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1796676900000,"ETR":1796688000000,"LOCATION":"Fall Lake Township","ORDERID":"JE.2612.000520","STATUS":"Assigned"},"type":"Feature"}
 ]}

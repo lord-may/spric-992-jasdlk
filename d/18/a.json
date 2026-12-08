@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.117412,46.780081],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1796739097000,"ETR":1796753700000,"LOCATION":"Duluth - Central Hillside","ORDERID":"JE.2612.000535","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.094906,46.799844],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796739737000,"ETR":1796754600000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000542","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-94.550974,46.999214],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1796751923000,"ETR":1796763600000,"LOCATION":"Shingobee Township","ORDERID":"JE.2612.000560","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-94.550974,46.999214],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1796751923000,"ETR":1796763600000,"LOCATION":"Shingobee Township","ORDERID":"JE.2612.000560","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.829079,46.352964],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1796753460000,"ETR":1796760900000,"LOCATION":"Sturgeon Lake Township","ORDERID":"JE.2612.000561","STATUS":"Assigned"},"type":"Feature"}
 ]}

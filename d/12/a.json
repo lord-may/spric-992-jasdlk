@@ -22,9 +22,8 @@
 {"geometry":null,"properties":{"County":"SHELBY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"WARREN","TotOut":"1"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"6","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.967001,40.143938],"type":"Point"},"properties":{"COUNTY":"CHAMPAIGN","EstimateTime":"12/08/2026 12:00 AM","INCIDENTID":"1825281","IND":"D","LAT":"40.14393756","LNG":"-83.9670013270859","OutageTime":"12/07/2026 06:57 PM","TOTALCUSTS":"4"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.19336,39.808497],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 11:00 PM","INCIDENTID":"1825284","IND":"D","LAT":"39.80849716","LNG":"-84.1933604106482","OutageTime":"12/07/2026 07:15 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.012321,39.348252],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/08/2026 12:00 AM","INCIDENTID":"1825288","IND":"D","LAT":"39.34825243","LNG":"-84.0123213076418","OutageTime":"12/07/2026 09:03 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"TotalOut":"5","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.968045,40.143154],"type":"Point"},"properties":{"COUNTY":"CHAMPAIGN","EstimateTime":"12/08/2026 01:00 AM","INCIDENTID":"1825281","IND":"D","LAT":"40.14315436","LNG":"-83.968045273912","OutageTime":"12/07/2026 06:57 PM","TOTALCUSTS":"4"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.194399,39.807714],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 11:00 PM","INCIDENTID":"1825284","IND":"D","LAT":"39.80771396","LNG":"-84.1943988506662","OutageTime":"12/07/2026 07:15 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

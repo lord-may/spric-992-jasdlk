@@ -2,7 +2,7 @@
 {"geometry":null,"properties":{"County":"AUGLAIZE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BROWN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"3"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"4"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
@@ -23,9 +23,9 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"6","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.167657,39.758992],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 09:00 PM","INCIDENTID":"1825256","IND":"D","LAT":"39.75899202","LNG":"-84.1676574503471","OutageTime":"12/07/2026 02:48 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.084376,39.768158],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 09:00 PM","INCIDENTID":"1825257","IND":"D","LAT":"39.7681582","LNG":"-84.0843764871167","OutageTime":"12/07/2026 02:57 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.151302,40.320611],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/07/2026 09:00 PM","INCIDENTID":"1825280","IND":"D","LAT":"40.32061109","LNG":"-84.1513017899637","OutageTime":"12/07/2026 06:46 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.965957,40.144721],"type":"Point"},"properties":{"COUNTY":"CHAMPAIGN","EstimateTime":"null","INCIDENTID":"1825281","IND":"D","LAT":"40.14472076","LNG":"-83.9659573802598","OutageTime":"12/07/2026 06:57 PM","TOTALCUSTS":"3"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"7","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.166808,39.759633],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 09:00 PM","INCIDENTID":"1825256","IND":"D","LAT":"39.75963282","LNG":"-84.1668084863126","OutageTime":"12/07/2026 02:48 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.083527,39.768799],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/07/2026 09:00 PM","INCIDENTID":"1825257","IND":"D","LAT":"39.768799","LNG":"-84.0835274013255","OutageTime":"12/07/2026 02:57 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.150445,40.321252],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/07/2026 09:00 PM","INCIDENTID":"1825280","IND":"D","LAT":"40.32125189","LNG":"-84.1504452574508","OutageTime":"12/07/2026 06:46 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.965103,40.145362],"type":"Point"},"properties":{"COUNTY":"CHAMPAIGN","EstimateTime":"12/07/2026 09:00 PM","INCIDENTID":"1825281","IND":"D","LAT":"40.14536156","LNG":"-83.9651032419475","OutageTime":"12/07/2026 06:57 PM","TOTALCUSTS":"4"},"type":"Feature"}
 ]}

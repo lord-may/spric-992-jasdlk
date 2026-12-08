@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":null,"properties":{"County":"AUGLAIZE","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"AUGLAIZE","TotOut":"30"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BROWN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"2","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.842907,40.537285],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/08/2026 09:00 AM","INCIDENTID":"1825297","IND":"D","LAT":"40.5372851","LNG":"-83.842906966528","OutageTime":"12/08/2026 02:45 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.189374,40.007554],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/08/2026 11:00 AM","INCIDENTID":"1825304","IND":"D","LAT":"40.00755421","LNG":"-84.1893740070949","OutageTime":"12/08/2026 08:08 AM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"32","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.84428,40.536262],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/08/2026 09:00 AM","INCIDENTID":"1825297","IND":"D","LAT":"40.5362616","LNG":"-83.8442797976174","OutageTime":"12/08/2026 02:45 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.190735,40.006531],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/08/2026 11:00 AM","INCIDENTID":"1825304","IND":"D","LAT":"40.00653071","LNG":"-84.190735296915","OutageTime":"12/08/2026 08:08 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.977571,40.582754],"type":"Point"},"properties":{"COUNTY":"AUGLAIZE","EstimateTime":"null","INCIDENTID":"1825310","IND":"D","LAT":"40.58275353","LNG":"-83.9775705030786","OutageTime":"12/08/2026 08:36 AM","TOTALCUSTS":"30"},"type":"Feature"}
 ]}

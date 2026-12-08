@@ -10,5 +10,6 @@
 {"geometry":{"coordinates":[-85.649619,43.815677],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796780700000,"id":"1983775","nbrOut":1,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-85.654255,43.813927],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796788800000,"id":"1983777","nbrOut":1,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-85.651452,43.815755],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796788800000,"id":"1983778","nbrOut":1,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-84.374811,44.933382],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796789700000,"id":"1983780","nbrOut":3,"planned":false},"type":"Feature"}
+{"geometry":{"coordinates":[-84.374811,44.933382],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1796789700000,"id":"1983780","nbrOut":3,"planned":false},"type":"Feature"},
+{"geometry":{"coordinates":[-85.437177,43.79652],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1796783400000,"id":"1983782","nbrOut":3,"planned":false},"type":"Feature"}
 ]}

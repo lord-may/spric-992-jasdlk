@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.094906,46.799844],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796739737000,"ETR":1796754600000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.000542","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.829079,46.352964],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1796753460000,"ETR":1796760900000,"LOCATION":"Sturgeon Lake Township","ORDERID":"JE.2612.000561","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.674401,46.50173],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":21,"DATEOFF":1796755338000,"ETR":1796762700000,"LOCATION":"Barnum Township","ORDERID":"JE.2612.000564","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.674401,46.50173],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":21,"DATEOFF":1796755338000,"ETR":1796762700000,"LOCATION":"Barnum Township","ORDERID":"JE.2612.000564","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.198951,46.706736],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1785,"DATEOFF":1796756624000,"ETR":1796764500000,"LOCATION":"Duluth - Smithville,Duluth - Fairmount Irving,Duluth - Norton Park,Duluth - Gary New Duluth,Duluth - Morgan Park,Duluth - Riverside","ORDERID":"JE.2612.000565","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.206675,46.711137],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":15,"DATEOFF":1796756617000,"ETR":1796768100000,"LOCATION":"Duluth - Smithville,Duluth - Norton Park,Duluth - Riverside","ORDERID":"JE.2612.000568","STATUS":"New Outage"},"type":"Feature"}
 ]}

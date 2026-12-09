@@ -10,12 +10,12 @@
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"GREENE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HARDIN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"115"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,7 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"150","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.163639,39.910781],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/09/2026 05:00 PM","INCIDENTID":"1825545","IND":"D","LAT":"39.9107808","LNG":"-84.1636388364894","OutageTime":"12/09/2026 02:04 PM","TOTALCUSTS":"115"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.62473,39.576806],"type":"Point"},"properties":{"COUNTY":"BUTLER","EstimateTime":"12/09/2026 04:00 PM","INCIDENTID":"1825556","IND":"D","LAT":"39.57680567","LNG":"-84.6247304599546","OutageTime":"12/09/2026 02:10 PM","TOTALCUSTS":"35"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"36","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.62894,39.573619],"type":"Point"},"properties":{"COUNTY":"BUTLER","EstimateTime":"12/09/2026 04:00 PM","INCIDENTID":"1825556","IND":"D","LAT":"39.57361947","LNG":"-84.628939701822","OutageTime":"12/09/2026 02:10 PM","TOTALCUSTS":"35"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.381049,39.356908],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"null","INCIDENTID":"1825559","IND":"D","LAT":"39.3569075","LNG":"-83.381048587231","OutageTime":"12/09/2026 02:39 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.701221,40.778243],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":1,"DEVICE_FCID":100554,"FEEDER_ID":"3813","INCIDENT_ID":526969,"LES_AREA":"","REGION":3,"STATUS":0,"TIME_OUTAGE":"12/09/2026 10:48 AM","X":160397.531,"Y":192456.984},"type":"Feature"}
+{"geometry":{"coordinates":[-96.699419,40.77837],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":23,"DEVICE_FCID":100870,"FEEDER_ID":"3813","INCIDENT_ID":526974,"LES_AREA":"","REGION":3,"STATUS":1,"TIME_OUTAGE":"12/09/2026 10:48 AM","X":160896.5,"Y":192503},"type":"Feature"},
+{"geometry":{"coordinates":[-96.629795,40.821636],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":1,"DEVICE_FCID":100554,"FEEDER_ID":"6224","INCIDENT_ID":526976,"LES_AREA":"","REGION":1,"STATUS":0,"TIME_OUTAGE":"12/09/2026 11:01 AM","X":180169.813,"Y":208272.625},"type":"Feature"},
+{"geometry":{"coordinates":[-96.673587,40.814647],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":1,"DEVICE_FCID":100554,"FEEDER_ID":"4024","INCIDENT_ID":526979,"LES_AREA":"","REGION":4,"STATUS":0,"TIME_OUTAGE":"12/09/2026 11:09 AM","X":168049.25,"Y":205721.2},"type":"Feature"}
 ]}

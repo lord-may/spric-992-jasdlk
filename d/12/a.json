@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"2"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"325"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"324"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,11 +23,10 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"1"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"330","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.624119,39.577268],"type":"Point"},"properties":{"COUNTY":"BUTLER","EstimateTime":"12/09/2026 07:00 PM","INCIDENTID":"1825556","IND":"D","LAT":"39.57726847","LNG":"-84.6241190616945","OutageTime":"12/09/2026 02:10 PM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.05504,39.550811],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/09/2026 09:00 PM","INCIDENTID":"1825567","IND":"D","LAT":"39.55081126","LNG":"-84.0550404104558","OutageTime":"12/09/2026 03:05 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.276129,39.870596],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/09/2026 11:00 PM","INCIDENTID":"1825572","IND":"D","LAT":"39.8705962","LNG":"-84.2761289256045","OutageTime":"12/09/2026 03:30 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.182544,39.634526],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/09/2026 08:00 PM","INCIDENTID":"1825575","IND":"D","LAT":"39.63452563","LNG":"-84.1825443290396","OutageTime":"12/09/2026 03:42 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.210628,39.621151],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/09/2026 07:00 PM","INCIDENTID":"1825576","IND":"D","LAT":"39.62115103","LNG":"-84.2106275989264","OutageTime":"12/09/2026 03:36 PM","TOTALCUSTS":"323"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.177912,40.06554],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/09/2026 08:00 PM","INCIDENTID":"1825578","IND":"D","LAT":"40.06554039","LNG":"-84.1779124310939","OutageTime":"12/09/2026 03:48 PM","TOTALCUSTS":"2"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"329","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.626036,39.575818],"type":"Point"},"properties":{"COUNTY":"BUTLER","EstimateTime":"12/09/2026 07:00 PM","INCIDENTID":"1825556","IND":"D","LAT":"39.57581777","LNG":"-84.6260355600866","OutageTime":"12/09/2026 02:10 PM","TOTALCUSTS":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.056956,39.549361],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/09/2026 09:00 PM","INCIDENTID":"1825567","IND":"D","LAT":"39.54936056","LNG":"-84.0569561214714","OutageTime":"12/09/2026 03:05 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.278054,39.869146],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/09/2026 11:00 PM","INCIDENTID":"1825572","IND":"D","LAT":"39.8691455","LNG":"-84.2780542264555","OutageTime":"12/09/2026 03:30 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.212545,39.6197],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/09/2026 07:00 PM","INCIDENTID":"1825576","IND":"D","LAT":"39.61970033","LNG":"-84.2125454056677","OutageTime":"12/09/2026 03:36 PM","TOTALCUSTS":"323"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.179844,40.06409],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/09/2026 10:00 PM","INCIDENTID":"1825578","IND":"D","LAT":"40.06408969","LNG":"-84.1798436567661","OutageTime":"12/09/2026 03:48 PM","TOTALCUSTS":"2"},"type":"Feature"}
 ]}

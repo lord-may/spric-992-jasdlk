@@ -1,3 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.915744,47.591872],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":10,"DATEOFF":1796826772000,"ETR":1796838300000,"LOCATION":"Balkan Township","ORDERID":"JE.2612.000614","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.915744,47.591872],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":10,"DATEOFF":1796826772000,"ETR":1796838300000,"LOCATION":"Balkan Township","ORDERID":"JE.2612.000614","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-91.963259,46.928959],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1796827804000,"ETR":1796835600000,"LOCATION":"Lakewood Township","ORDERID":"JE.2612.000619","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.006411,46.470094],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":5,"DATEOFF":1796828329000,"ETR":1796840100000,"LOCATION":"Irondale Township","ORDERID":"JE.2612.000620","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.246852,46.503381],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1796828436000,"ETR":1796840100000,"LOCATION":"Lake Edward Township","ORDERID":"JE.2612.000621","STATUS":"New Outage"},"type":"Feature"}
 ]}

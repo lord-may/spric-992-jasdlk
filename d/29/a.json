@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-89.040005,43.424846],"type":"Point"},"properties":{"crewAssigned":true,"id":"338628","nbrOut":1,"planned":false,"timeOff":1796837452814},"type":"Feature"},
 {"geometry":{"coordinates":[-89.59758,44.210348],"type":"Point"},"properties":{"crewAssigned":true,"id":"338635","nbrOut":2,"planned":false,"timeOff":1796843057816},"type":"Feature"},
-{"geometry":{"coordinates":[-89.808711,44.119257],"type":"Point"},"properties":{"crewAssigned":true,"id":"338636","nbrOut":1,"planned":false,"timeOff":1796847232000},"type":"Feature"}
+{"geometry":{"coordinates":[-89.808711,44.119257],"type":"Point"},"properties":{"comment":"Secondary fault","crewAssigned":true,"estimateTime":1796856300000,"id":"338636","nbrOut":1,"planned":false,"timeOff":1796847232000},"type":"Feature"},
+{"geometry":{"coordinates":[-89.124662,44.089429],"type":"Point"},"properties":{"crewAssigned":false,"id":"338637","nbrOut":1,"planned":false,"timeOff":1796849782103},"type":"Feature"}
 ]}

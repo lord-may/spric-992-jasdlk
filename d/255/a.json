@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-93.096724,45.271619],"type":"Point"},"properties":{"CREW_STATU":"Outage","CRITICAL_C":0,"CUSTOMER_C":1,"CUSTOMER_RESTO":0,"DEVICE_FCI":null,"DEVICE_OID":null,"FID":2,"INCIDENT_I":null,"TIME_OUTAG":"December 11 2026 12:33 P","TIME_RESTO":null,"X":-93.0967242356938,"Y":45.27161852889241},"type":"Feature"},
-{"geometry":{"coordinates":[-93.156348,45.128194],"type":"Point"},"properties":{"CREW_STATU":"Crew Responding","CRITICAL_C":0,"CUSTOMER_C":1,"CUSTOMER_RESTO":0,"DEVICE_FCI":null,"DEVICE_OID":null,"FID":5,"INCIDENT_I":null,"TIME_OUTAG":"December 11 2026 12:52 P","TIME_RESTO":null,"X":-93.15634804689986,"Y":45.12819353027973},"type":"Feature"}
+{"geometry":{"coordinates":[-93.156348,45.128194],"type":"Point"},"properties":{"CREW_STATU":"Crew Arrived","CRITICAL_C":0,"CUSTOMER_C":1,"CUSTOMER_RESTO":0,"DEVICE_FCI":null,"DEVICE_OID":null,"FID":5,"INCIDENT_I":null,"TIME_OUTAG":"December 11 2026 12:52 P","TIME_RESTO":null,"X":-93.15634804689986,"Y":45.12819353027973},"type":"Feature"}
 ]}

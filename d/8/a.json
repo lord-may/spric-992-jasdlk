@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.387472,42.491232],"type":"Point"},"properties":{"CreateDatetime":"12-11  08:09 AM","District":"540A","Downstream":10,"ETA":"","ETR":"12-11  12:00 PM","ETR_SOURCE":"MAN","FacJobStatusCd":"WORKING","HasActiveASM":"","IS_STORM_ACTIVE":"","IncidentID":"2005642920","Latitude":42.491232,"LocationCause":"SCHEDULED CONSTRUCTION","Longitude":-92.387472,"MAJ_OTG_ID":"","METRO_AREA":"Waterloo","StatusCd":"WORKING"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.652635,41.588091],"type":"Point"},"properties":{"CreateDatetime":"12-11  08:14 AM","District":"524A","Downstream":1,"ETA":"","ETR":"12-11  10:30 AM","ETR_SOURCE":"SYS","FacJobStatusCd":"","HasActiveASM":"","IS_STORM_ACTIVE":"","IncidentID":"2005643408","Latitude":41.588091,"LocationCause":"","Longitude":-93.652635,"MAJ_OTG_ID":"0","METRO_AREA":"Des Moines","StatusCd":""},"type":"Feature"}
 ]}

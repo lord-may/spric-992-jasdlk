@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,9 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"4","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.539471,40.787677],"type":"Point"},"properties":{"COUNTY":"VAN WERT","EstimateTime":"12/11/2026 03:00 PM","INCIDENTID":"1825882","IND":"D","LAT":"40.78767721","LNG":"-84.5394711353422","OutageTime":"12/11/2026 09:12 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.04388,39.774163],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/11/2026 02:00 PM","INCIDENTID":"1825899","IND":"D","LAT":"39.77416328","LNG":"-84.0438798281546","OutageTime":"12/11/2026 11:45 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.027693,39.8012],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"null","INCIDENTID":"1825905","IND":"D","LAT":"39.80120019","LNG":"-84.0276933081834","OutageTime":"12/11/2026 12:39 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.106789,39.84993],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1825906","IND":"D","LAT":"39.84993018","LNG":"-84.1067890681138","OutageTime":"12/11/2026 12:43 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"3","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.538416,40.78846],"type":"Point"},"properties":{"COUNTY":"VAN WERT","EstimateTime":"12/11/2026 03:00 PM","INCIDENTID":"1825882","IND":"D","LAT":"40.78846041","LNG":"-84.5384163079867","OutageTime":"12/11/2026 09:12 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.042842,39.774946],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/11/2026 02:00 PM","INCIDENTID":"1825899","IND":"D","LAT":"39.77494648","LNG":"-84.0428419097978","OutageTime":"12/11/2026 11:45 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.026655,39.801983],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/11/2026 03:00 PM","INCIDENTID":"1825905","IND":"D","LAT":"39.80198339","LNG":"-84.0266549502599","OutageTime":"12/11/2026 12:39 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

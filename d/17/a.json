@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-96.628404,40.846596],"type":"Point"},"properties":{"CAUSE":105,"CUSTOMER_COUNT":69,"DEVICE_FCID":100870,"FEEDER_ID":"6746","INCIDENT_ID":527049,"LES_AREA":"67th-70th St/ Fremont-North Cotner","REGION":1,"STATUS":1,"TIME_OUTAGE":"12/11/2026 04:48 PM","X":180548.672,"Y":217367.25},"type":"Feature"},
-{"geometry":{"coordinates":[-96.65853,40.769661],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":38,"DEVICE_FCID":100870,"FEEDER_ID":"5813","INCIDENT_ID":527058,"LES_AREA":"S 44th- S 45th/ Pionners to LaSalle","REGION":2,"STATUS":0,"TIME_OUTAGE":"12/11/2026 04:37 PM","X":172222.781,"Y":189331.047},"type":"Feature"}
+{"geometry":{"coordinates":[-96.65853,40.769661],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":38,"DEVICE_FCID":100870,"FEEDER_ID":"5813","INCIDENT_ID":527058,"LES_AREA":"S 44th- S 45th/ Pionners to LaSalle","REGION":2,"STATUS":1,"TIME_OUTAGE":"12/11/2026 04:37 PM","X":172222.781,"Y":189331.047},"type":"Feature"}
 ]}

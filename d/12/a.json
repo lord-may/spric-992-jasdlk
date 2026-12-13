@@ -19,11 +19,12 @@
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"SHELBY","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"SHELBY","TotOut":"2"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"4","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.651164,39.734057],"type":"Point"},"properties":{"COUNTY":"PREBLE","EstimateTime":"12/13/2026 05:00 AM","INCIDENTID":"1826029","IND":"D","LAT":"39.73405663","LNG":"-84.6511635921053","OutageTime":"12/12/2026 10:12 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.233499,39.777776],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/13/2026 05:00 AM","INCIDENTID":"1826045","IND":"D","LAT":"39.77777594","LNG":"-84.2334991251612","OutageTime":"12/13/2026 01:20 AM","TOTALCUSTS":"3"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"6","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.651706,39.733647],"type":"Point"},"properties":{"COUNTY":"PREBLE","EstimateTime":"12/13/2026 05:00 AM","INCIDENTID":"1826029","IND":"D","LAT":"39.73364723","LNG":"-84.651705777308","OutageTime":"12/12/2026 10:12 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.234042,39.777367],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/13/2026 05:00 AM","INCIDENTID":"1826045","IND":"D","LAT":"39.77736654","LNG":"-84.2340416812478","OutageTime":"12/13/2026 01:20 AM","TOTALCUSTS":"3"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.205965,40.449787],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"null","INCIDENTID":"1826046","IND":"D","LAT":"40.44978659","LNG":"-84.2059649243062","OutageTime":"12/13/2026 04:26 AM","TOTALCUSTS":"2"},"type":"Feature"}
 ]}

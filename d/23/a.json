@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.840669,45.82489],"type":"Point"},"properties":{"cause":"Equipment failure, Overhead Equipment","crewAssigned":true,"estimateTime":1797131700000,"id":"733337","nbrOut":1,"timeOff":1797122129349},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-92.845744,45.822799],[-92.839052,45.822918],[-92.840669,45.82489],[-92.847891,45.825397],[-92.848987,45.825203],[-92.847945,45.823275],[-92.845744,45.822799]]],"type":"Polygon"},{"coordinates":[-92.844244,45.82402],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Equipment failure, Overhead Equipment","crewAssigned":true,"estimateTime":1797132600000,"id":"733341","nbrOut":9,"timeOff":1797124713000},"type":"Feature"}
 ]}

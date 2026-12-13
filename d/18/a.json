@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.473479,47.285579],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":22,"DATEOFF":1797192406000,"ETR":1797203700000,"LOCATION":"Grand Rapids,Arbo Township,Coleraine","ORDERID":"JE.2612.000806","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-93.451398,47.301656],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797192409000,"ETR":1797203700000,"LOCATION":"Arbo Township","ORDERID":"JE.2612.000816","STATUS":"New Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-93.473479,47.285579],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":22,"DATEOFF":1797192406000,"ETR":1797203700000,"LOCATION":"Grand Rapids,Arbo Township,Coleraine","ORDERID":"JE.2612.000806","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.451398,47.301656],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797192409000,"ETR":1797203700000,"LOCATION":"Arbo Township","ORDERID":"JE.2612.000816","STATUS":"Assigned"},"type":"Feature"}
 ]}

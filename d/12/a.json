@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"7"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"1"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"2"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,11 +23,10 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"148","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.626171,40.491904],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826104","IND":"D","LAT":"40.49190418","LNG":"-84.6261706284402","OutageTime":"12/14/2026 09:48 AM","TOTALCUSTS":"7"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.40597,39.56067],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826142","IND":"D","LAT":"39.56067033","LNG":"-83.4059696872563","OutageTime":"12/14/2026 01:26 PM","TOTALCUSTS":"136"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.023892,39.919592],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/14/2026 10:00 PM","INCIDENTID":"1826155","IND":"D","LAT":"39.91959234","LNG":"-84.0238918451103","OutageTime":"12/14/2026 02:03 PM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.248948,39.650424],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826170","IND":"D","LAT":"39.65042435","LNG":"-84.248947951376","OutageTime":"12/14/2026 03:44 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.18611,39.934597],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826176","IND":"D","LAT":"39.9345971","LNG":"-84.1861100172184","OutageTime":"12/14/2026 04:30 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.19978,39.78245],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/14/2026 08:00 PM","INCIDENTID":"1826183","IND":"D","LAT":"39.78244954","LNG":"-84.1997798464183","OutageTime":"12/14/2026 05:38 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"147","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.626803,40.491432],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826104","IND":"D","LAT":"40.49143248","LNG":"-84.6268028649503","OutageTime":"12/14/2026 09:48 AM","TOTALCUSTS":"7"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.406593,39.560199],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826142","IND":"D","LAT":"39.56019863","LNG":"-83.4065926917328","OutageTime":"12/14/2026 01:26 PM","TOTALCUSTS":"136"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.024518,39.919121],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/14/2026 10:00 PM","INCIDENTID":"1826155","IND":"D","LAT":"39.91912064","LNG":"-84.0245183549165","OutageTime":"12/14/2026 02:03 PM","TOTALCUSTS":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.249572,39.649953],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826170","IND":"D","LAT":"39.64995265","LNG":"-84.2495718262921","OutageTime":"12/14/2026 03:44 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.186737,39.934125],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/14/2026 07:00 PM","INCIDENTID":"1826176","IND":"D","LAT":"39.9341254","LNG":"-84.1867366749951","OutageTime":"12/14/2026 04:30 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

@@ -13,7 +13,7 @@
 {"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MERCER","TotOut":"5"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,7 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"128","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.626373,40.491753],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/15/2026 01:00 AM","INCIDENTID":"1826104","IND":"D","LAT":"40.49175288","LNG":"-84.626373421283","OutageTime":"12/14/2026 09:48 AM","TOTALCUSTS":"5"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.40617,39.560519],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/15/2026 01:00 AM","INCIDENTID":"1826142","IND":"D","LAT":"39.56051903","LNG":"-83.4061695188809","OutageTime":"12/14/2026 01:26 PM","TOTALCUSTS":"123"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"123","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.409555,39.557956],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/15/2026 01:00 AM","INCIDENTID":"1826142","IND":"D","LAT":"39.55795583","LNG":"-83.4095549016968","OutageTime":"12/14/2026 01:26 PM","TOTALCUSTS":"123"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.408115,39.559117],"type":"Point"},"properties":{"EstimateTime":"null","INCIDENTID":"1826197","IND":"D","LAT":"39.5591169","LNG":"-83.4081150310394","OutageTime":"12/14/2026 01:37 PM","TOTALCUSTS":"111"},"type":"Feature"}
 ]}

@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-96.68653,40.824188],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":1,"DEVICE_FCID":100554,"FEEDER_ID":"4012","INCIDENT_ID":527116,"LES_AREA":"","REGION":4,"STATUS":0,"TIME_OUTAGE":"12/15/2026 07:57 AM","X":164466.047,"Y":209196.938},"type":"Feature"},
+{"geometry":{"coordinates":[-96.657015,40.823952],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":1,"DEVICE_FCID":100554,"FEEDER_ID":"6023","INCIDENT_ID":527117,"LES_AREA":"","REGION":1,"STATUS":0,"TIME_OUTAGE":"12/15/2026 08:01 AM","X":172635.484,"Y":209112.391},"type":"Feature"},
+{"geometry":{"coordinates":[-96.656754,40.824491],"type":"Point"},"properties":{"CAUSE":0,"CUSTOMER_COUNT":9,"DEVICE_FCID":100553,"FEEDER_ID":"6023","INCIDENT_ID":527118,"LES_AREA":"45th - 46th --- Orchard - Xst","REGION":1,"STATUS":1,"TIME_OUTAGE":"12/15/2026 07:56 AM","X":172707.672,"Y":209309.109},"type":"Feature"}
 ]}

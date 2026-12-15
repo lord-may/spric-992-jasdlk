@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-93.937104,41.56472],"type":"Point"},"properties":{"CreateDatetime":"12-15  02:17 AM","District":"515A","Downstream":1,"ETA":"12-15  02:44 AM","ETR":"12-15  07:00 AM","ETR_SOURCE":"SYS","FacJobStatusCd":"EN ROUTE","HasActiveASM":"","IS_STORM_ACTIVE":"","IncidentID":"2005643963","Latitude":41.56472,"LocationCause":"","Longitude":-93.937104,"MAJ_OTG_ID":"0","METRO_AREA":"Des Moines","StatusCd":"EN ROUTE"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.946088,41.564963],"type":"Point"},"properties":{"CreateDatetime":"12-15  02:25 AM","District":"515A","Downstream":1,"ETA":"","ETR":"12-15  07:15 AM","ETR_SOURCE":"SYS","FacJobStatusCd":"","HasActiveASM":"","IS_STORM_ACTIVE":"","IncidentID":"2005643964","Latitude":41.564963,"LocationCause":"","Longitude":-93.946088,"MAJ_OTG_ID":"0","METRO_AREA":"Des Moines","StatusCd":""},"type":"Feature"}
 ]}

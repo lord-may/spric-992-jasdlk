@@ -3,7 +3,7 @@
 {"geometry":null,"properties":{"County":"BROWN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLARK","TotOut":"2"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
@@ -23,9 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"9","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.630238,40.488869],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/14/2026 10:00 PM","INCIDENTID":"1826104","IND":"D","LAT":"40.48886928","LNG":"-84.6302384142885","OutageTime":"12/14/2026 09:48 AM","TOTALCUSTS":"5"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.027923,39.916557],"type":"Point"},"properties":{"COUNTY":"CLARK","EstimateTime":"12/14/2026 10:00 PM","INCIDENTID":"1826155","IND":"D","LAT":"39.91655744","LNG":"-84.0279227855616","OutageTime":"12/14/2026 02:03 PM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.190142,39.931562],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/14/2026 09:00 PM","INCIDENTID":"1826176","IND":"D","LAT":"39.9315622","LNG":"-84.1901419097062","OutageTime":"12/14/2026 04:30 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.375504,39.363699],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/14/2026 09:00 PM","INCIDENTID":"1826187","IND":"D","LAT":"39.36369944","LNG":"-83.3755040672948","OutageTime":"12/14/2026 07:22 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"7","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.624584,40.493088],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/14/2026 10:00 PM","INCIDENTID":"1826104","IND":"D","LAT":"40.49308788","LNG":"-84.6245840726694","OutageTime":"12/14/2026 09:48 AM","TOTALCUSTS":"5"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.184537,39.935781],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/14/2026 09:00 PM","INCIDENTID":"1826176","IND":"D","LAT":"39.9357808","LNG":"-84.1845374609109","OutageTime":"12/14/2026 04:30 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.369949,39.367918],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/14/2026 09:00 PM","INCIDENTID":"1826187","IND":"D","LAT":"39.36791804","LNG":"-83.3699489888249","OutageTime":"12/14/2026 07:22 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

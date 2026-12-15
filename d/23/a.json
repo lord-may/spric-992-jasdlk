@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-91.910553,46.219579],[-91.906071,46.221543],[-91.905846,46.221972],[-91.908236,46.221705],[-91.910553,46.219579]]],"type":"Polygon"},{"coordinates":[-91.908029,46.221071],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1797361200000,"id":"733417","nbrOut":4,"timeOff":1797355862000},"type":"Feature"},
 {"geometry":{"coordinates":[-92.487838,46.306942],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1797356700000,"id":"733426","nbrOut":1,"timeOff":1797348137000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.963963,45.506512],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1797361200000,"id":"733430","nbrOut":1,"timeOff":1797353691000},"type":"Feature"}
+{"geometry":{"coordinates":[-92.963963,45.506512],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1797361200000,"id":"733430","nbrOut":1,"timeOff":1797353691000},"type":"Feature"},
+{"geometry":{"coordinates":[-92.142687,46.143064],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1797366600000,"id":"733433","nbrOut":1,"timeOff":1797358623000},"type":"Feature"},
+{"geometry":{"coordinates":[-92.494359,46.664452],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1797368400000,"id":"733434","nbrOut":1,"timeOff":1797358841481},"type":"Feature"}
 ]}

@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.334638,46.777565],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1797339802000,"ETR":1797365700000,"LOCATION":"Solway Township","ORDERID":"JE.2612.000919","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.334638,46.777565],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1797339802000,"ETR":1797365700000,"LOCATION":"Solway Township","ORDERID":"JE.2612.000919","STATUS":"Repairs in Progress"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.063396,46.717241],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797343187000,"ETR":1797362100000,"LOCATION":"Superior","ORDERID":"JE.2612.000920","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.238545,47.520366],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797343813000,"ETR":1797362100000,"LOCATION":"Aurora","ORDERID":"JE.2612.000921","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.238545,47.520366],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797343813000,"ETR":1797362100000,"LOCATION":"Aurora","ORDERID":"JE.2612.000921","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.819742,47.377802],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1797365608000,"ETR":1797377400000,"LOCATION":"Hibbing","ORDERID":"JE.2612.000961","STATUS":"New Outage"},"type":"Feature"}
 ]}

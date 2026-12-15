@@ -1,9 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-100.53,41.23],"type":"Point"},"properties":{"affected":2,"status":"outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-99.15,41.11],"type":"Point"},"properties":{"affected":2,"status":"outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-99.15,41.13],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-99.15,41.15],"type":"Point"},"properties":{"affected":3,"status":"outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-99.15,41.11],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-99.17,41.11],"type":"Point"},"properties":{"affected":3,"status":"outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-99.17,41.13],"type":"Point"},"properties":{"affected":2,"status":"outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-99.17,41.15],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-99.17,41.13],"type":"Point"},"properties":{"affected":1,"status":"outage"},"type":"Feature"}
 ]}

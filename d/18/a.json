@@ -6,5 +6,6 @@
 {"geometry":{"coordinates":[-95.05314,46.938101],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797346500000,"ETR":1797357600000,"LOCATION":"Park Rapids","ORDERID":"JE.2612.000923","STATUS":"New Outage"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.099365,46.850105],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":17,"DATEOFF":1797346770000,"ETR":1797354900000,"LOCATION":"Duluth - Woodland","ORDERID":"JE.2612.000925","STATUS":"Assigned"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.334775,46.806661],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":109,"DATEOFF":1797347089000,"ETR":1797354900000,"LOCATION":"Solway Township","ORDERID":"JE.2612.000943","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.67794,47.407168],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1797346962000,"ETR":1797358500000,"LOCATION":"Clinton Township","ORDERID":"JE.2612.000944","STATUS":"New Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.67794,47.407168],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1797346962000,"ETR":1797358500000,"LOCATION":"Clinton Township","ORDERID":"JE.2612.000944","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.729724,47.513478],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797348617000,"ETR":1797360300000,"LOCATION":"Kinney","ORDERID":"JE.2612.000947","STATUS":"New Outage"},"type":"Feature"}
 ]}

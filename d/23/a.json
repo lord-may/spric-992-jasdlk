@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.528073,46.302256],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1797444000000,"id":"733440","nbrOut":28,"timeOff":1797429600000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-92.5145,46.299916],[-92.475252,46.300916],[-92.471893,46.301611],[-92.464688,46.330151],[-92.465038,46.331535],[-92.487451,46.331925],[-92.5145,46.299916]]],"type":"Polygon"},{"coordinates":[-92.485547,46.314617],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1797444000000,"id":"733440","nbrOut":28,"timeOff":1797429601000},"type":"Feature"}
 ]}

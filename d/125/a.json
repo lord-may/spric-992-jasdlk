@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-91.918683,39.859409],"type":"Point"},"properties":{"cause":"Cause unknown","id":"274306","nbrOut":1,"planned":false,"timeOff":1797436178000},"type":"Feature"}
+{"geometry":{"coordinates":[-91.918683,39.859409],"type":"Point"},"properties":{"cause":"Construction","id":"274306","nbrOut":1,"planned":true,"timeOff":1797436178000},"type":"Feature"},
+{"geometry":{"coordinates":[-91.480916,39.716286],"type":"Point"},"properties":{"cause":"Maintenance","id":"274307","nbrOut":1,"planned":true,"timeOff":1797436618000},"type":"Feature"}
 ]}

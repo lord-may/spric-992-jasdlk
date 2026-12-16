@@ -22,7 +22,8 @@
 {"geometry":null,"properties":{"County":"SHELBY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"0","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.149933,39.713319],"type":"Point"},"properties":{"EstimateTime":"null","INCIDENTID":"1826303","IND":"D","LAT":"39.7133188","LNG":"-84.1499327509361","OutageTime":"12/15/2026 07:52 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"County":"WARREN","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.147953,39.714814],"type":"Point"},"properties":{"EstimateTime":"12/15/2026 11:00 PM","INCIDENTID":"1826303","IND":"D","LAT":"39.714814","LNG":"-84.147953174157","OutageTime":"12/15/2026 07:52 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.150621,39.58934],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"null","INCIDENTID":"1826305","IND":"D","LAT":"39.58933981","LNG":"-84.1506208043736","OutageTime":"12/15/2026 08:14 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

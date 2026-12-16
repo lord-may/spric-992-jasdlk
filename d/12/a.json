@@ -1,5 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":null,"properties":{"County":"AUGLAIZE","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"AUGLAIZE","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BROWN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
@@ -23,6 +23,7 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.79441,39.726611],"type":"Point"},"properties":{"COUNTY":"PREBLE","EstimateTime":"12/16/2026 11:00 AM","INCIDENTID":"1826336","IND":"D","LAT":"39.72661072","LNG":"-84.7944101981955","OutageTime":"12/16/2026 09:16 AM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"2","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.797474,39.724297],"type":"Point"},"properties":{"COUNTY":"PREBLE","EstimateTime":"12/16/2026 11:00 AM","INCIDENTID":"1826336","IND":"D","LAT":"39.72429672","LNG":"-84.7974743428432","OutageTime":"12/16/2026 09:16 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.091496,40.551283],"type":"Point"},"properties":{"COUNTY":"AUGLAIZE","EstimateTime":"null","INCIDENTID":"1826347","IND":"D","LAT":"40.55128276","LNG":"-84.0914958419964","OutageTime":"12/16/2026 09:58 AM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

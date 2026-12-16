@@ -1,3 +1,10 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-92.819742,47.377802],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1797365608000,"ETR":1797384600000,"LOCATION":"Hibbing","ORDERID":"JE.2612.000961","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.139159,46.782524],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1797428857000,"ETR":1797436800000,"LOCATION":"Duluth - Piedmont Heights","ORDERID":"JE.2612.000990","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.085697,46.847723],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797429986000,"ETR":1797437700000,"LOCATION":"Duluth - Woodland","ORDERID":"JE.2612.000994","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.580142,47.104026],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797431887000,"ETR":1797443100000,"LOCATION":"Walker","ORDERID":"JE.2612.000996","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.34412,46.002936],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797432487000,"ETR":1797444000000,"LOCATION":"Little Falls","ORDERID":"JE.2612.000999","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.008299,47.409627],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":4,"DATEOFF":1797433053000,"ETR":1797444000000,"LOCATION":"Hibbing","ORDERID":"JE.2612.001000","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.083706,46.79934],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":18,"DATEOFF":1797433430000,"ETR":1797441300000,"LOCATION":"Duluth - East Hillside Endion","ORDERID":"JE.2612.001001","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.222963,46.995635],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797434028000,"ETR":1797442200000,"LOCATION":"Fredenberg Township","ORDERID":"JE.2612.001003","STATUS":"Assigned"},"type":"Feature"}
 ]}

@@ -1,4 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.791293,46.26723],"type":"Point"},"properties":{"comment":"Planned outage for a new service construction project.  Approximate duration: 1 HOUR","crewAssigned":true,"id":"233430","nbrOut":1,"planned":true,"timeOff":1797446480368},"type":"Feature"},
-{"geometry":{"geometries":[{"coordinates":[[[-96.103153,46.728153],[-96.10079,46.728725],[-96.103691,46.728664],[-96.104302,46.72859],[-96.104311,46.728584],[-96.103153,46.728153]]],"type":"Polygon"},{"coordinates":[-96.102766,46.728504],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":false,"id":"233433","nbrOut":6,"planned":true,"timeOff":1797449374883},"type":"Feature"}
+{"geometry":{"coordinates":[-95.791293,46.26723],"type":"Point"},"properties":{"comment":"Planned outage for a new service construction project.  Approximate duration: 1 HOUR","crewAssigned":true,"id":"233430","nbrOut":1,"planned":true,"timeOff":1797446480368},"type":"Feature"}
 ]}

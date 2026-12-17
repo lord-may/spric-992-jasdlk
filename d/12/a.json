@@ -20,10 +20,9 @@
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"SHELBY","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"UNION","TotOut":"2"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"3","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.344393,40.271161],"type":"Point"},"properties":{"COUNTY":"UNION","EstimateTime":"12/17/2026 06:00 PM","INCIDENTID":"1826578","IND":"D","LAT":"40.27116127","LNG":"-83.3443927200216","OutageTime":"12/17/2026 04:39 PM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.713195,40.556469],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/17/2026 07:00 PM","INCIDENTID":"1826579","IND":"D","LAT":"40.55646869","LNG":"-84.7131945546438","OutageTime":"12/17/2026 04:52 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.714138,40.555766],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/17/2026 07:00 PM","INCIDENTID":"1826579","IND":"D","LAT":"40.55576559","LNG":"-84.7141379492885","OutageTime":"12/17/2026 04:52 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

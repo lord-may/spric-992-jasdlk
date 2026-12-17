@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.849178,46.965316],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":11,"DATEOFF":1797514895000,"ETR":1797525900000,"LOCATION":"Nevis","ORDERID":"JE.2612.001041","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-94.849178,46.965316],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":11,"DATEOFF":1797514895000,"ETR":1797525900000,"LOCATION":"Nevis","ORDERID":"JE.2612.001041","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.093035,46.027691],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797516679000,"ETR":1797527700000,"LOCATION":"Buh Township","ORDERID":"JE.2612.001044","STATUS":"Assigned"},"type":"Feature"}
 ]}

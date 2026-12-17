@@ -1,4 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.007073,45.533256],"type":"Point"},"properties":{"cause":"Poles down or Broken Pole","crewAssigned":true,"estimateTime":1797468300000,"id":"733452","nbrOut":1,"timeOff":1797458808265},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-93.007208,45.531129],[-93.007073,45.533262],[-93.008241,45.531223],[-93.007208,45.531129]]],"type":"Polygon"},{"coordinates":[-93.007504,45.531871],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Poles down or Broken Pole","crewAssigned":true,"estimateTime":1797475800000,"id":"733452","nbrOut":3,"timeOff":1797470400000},"type":"Feature"},
 {"geometry":{"coordinates":[-93.28547,46.003668],"type":"Point"},"properties":{"cause":"Poles down or Broken Pole","crewAssigned":true,"estimateTime":1797476400000,"id":"733455","nbrOut":1,"timeOff":1797467121001},"type":"Feature"}
 ]}

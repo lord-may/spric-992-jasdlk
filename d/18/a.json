@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.074579,46.848058],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1797603901000,"ETR":1797618600000,"LOCATION":"Duluth - Woodland","ORDERID":"JE.2612.001069","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.074579,46.848058],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1797603901000,"ETR":1797618600000,"LOCATION":"Duluth - Woodland","ORDERID":"JE.2612.001069","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.100191,46.78677],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797622201000,"ETR":1797630300000,"LOCATION":"Duluth - Downtown Canal Park","ORDERID":"JE.2612.001091","STATUS":"New Outage"},"type":"Feature"}
 ]}

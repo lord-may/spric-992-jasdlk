@@ -1,4 +1,6 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.074579,46.848058],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":2,"DATEOFF":1797603901000,"ETR":1797618600000,"LOCATION":"Duluth - Woodland","ORDERID":"JE.2612.001069","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-91.916414,46.927642],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":5,"DATEOFF":1797611139000,"ETR":1797618600000,"LOCATION":"Duluth Township","ORDERID":"JE.2612.001077","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-91.916414,46.927642],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":5,"DATEOFF":1797611139000,"ETR":1797618600000,"LOCATION":"Duluth Township","ORDERID":"JE.2612.001077","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.926024,46.487114],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":6,"DATEOFF":1797615074000,"ETR":1797626700000,"LOCATION":"Deerwood Township","ORDERID":"JE.2612.001082","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-93.399313,48.570319],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797615104000,"ETR":1797626700000,"LOCATION":"International Falls","ORDERID":"JE.2612.001083","STATUS":"Assigned"},"type":"Feature"}
 ]}

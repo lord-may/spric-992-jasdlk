@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.421879,37.957707],"type":"Point"},"properties":{"comment":"Crew has been dispatched and will respond after they finish a nearby job.","crewAssigned":true,"estimateTime":1797618600000,"id":"488418","nbrOut":1,"planned":false,"timeOff":1797610663000},"type":"Feature"},
-{"geometry":{"coordinates":[-95.507201,37.915956],"type":"Point"},"properties":{"cause":"Scheduled","comment":"Scheduled outage - pole change","crewAssigned":true,"estimateTime":1797620400000,"id":"488419","nbrOut":1,"planned":false,"timeOff":1797612530000},"type":"Feature"},
-{"geometry":{"coordinates":[-95.501443,37.916317],"type":"Point"},"properties":{"cause":"Scheduled","comment":"Scheduled outage - pole change","crewAssigned":true,"estimateTime":1797620400000,"id":"488420","nbrOut":1,"planned":false,"timeOff":1797612530000},"type":"Feature"}
+{"geometry":{"coordinates":[-95.421879,37.957707],"type":"Point"},"properties":{"comment":"Crew has been dispatched and will respond after they finish a nearby job.","crewAssigned":true,"estimateTime":1797618600000,"id":"488418","nbrOut":1,"planned":false,"timeOff":1797610663000},"type":"Feature"}
 ]}

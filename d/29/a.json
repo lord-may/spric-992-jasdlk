@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-88.995466,43.458841],"type":"Point"},"properties":{"crewAssigned":false,"id":"339069","nbrOut":1,"planned":false,"timeOff":1797604387933},"type":"Feature"}
+{"geometry":{"coordinates":[-89.699638,43.814686],"type":"Point"},"properties":{"comment":"PLANNED OUTAGE 12/18/26 FROM 9AM-11AM","crewAssigned":false,"estimateTime":1797613200000,"id":"338919","nbrOut":2,"planned":true,"timeOff":1797606000000},"type":"Feature"},
+{"geometry":{"coordinates":[-88.995466,43.458841],"type":"Point"},"properties":{"crewAssigned":false,"id":"339069","nbrOut":1,"planned":false,"timeOff":1797604387933},"type":"Feature"},
+{"geometry":{"coordinates":[-89.493609,44.155443],"type":"Point"},"properties":{"crewAssigned":true,"id":"339070","nbrOut":1,"planned":false,"timeOff":1797606205050},"type":"Feature"}
 ]}

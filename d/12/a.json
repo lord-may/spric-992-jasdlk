@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"28"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"27"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,6 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"28","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.087637,39.852869],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/19/2026 07:00 PM","INCIDENTID":"299929","IND":"T","LAT":"39.8528694075524","LNG":"-84.0876374139589","OutageTime":"12/19/2026 12:07 PM","TOTALCUSTS":"27"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.197285,39.801611],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/19/2026 08:00 PM","INCIDENTID":"1826853","IND":"D","LAT":"39.80161146","LNG":"-84.1972849047378","OutageTime":"12/19/2026 05:38 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"27","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.088618,39.852131],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/19/2026 07:00 PM","INCIDENTID":"299929","IND":"T","LAT":"39.8521307075524","LNG":"-84.0886175479402","OutageTime":"12/19/2026 12:07 PM","TOTALCUSTS":"27"},"type":"Feature"}
 ]}

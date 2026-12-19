@@ -10,7 +10,7 @@
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"GREENE","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HARDIN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
@@ -23,8 +23,6 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"2","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.004568,39.798459],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/18/2026 11:00 PM","INCIDENTID":"1826687","IND":"D","LAT":"39.7984594","LNG":"-84.0045677070392","OutageTime":"12/18/2026 05:07 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.7764,39.248859],"type":"Point"},"properties":{"COUNTY":"HIGHLAND","EstimateTime":"12/18/2026 10:00 PM","INCIDENTID":"1826694","IND":"D","LAT":"39.2488594","LNG":"-83.7764001144427","OutageTime":"12/18/2026 07:05 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.012479,39.792851],"type":"Point"},"properties":{"EstimateTime":"12/18/2026 11:00 PM","INCIDENTID":"1826702","IND":"D","LAT":"39.7928507","LNG":"-84.0124792225702","OutageTime":"12/18/2026 07:46 PM","TOTALCUSTS":"19"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.005712,39.797596],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/18/2026 11:00 PM","INCIDENTID":"1826687","IND":"D","LAT":"39.7975961","LNG":"-84.0057121888511","OutageTime":"12/18/2026 05:07 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

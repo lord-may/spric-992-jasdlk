@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.541045,36.775396],"type":"Point"},"properties":{"comment":"NO HITS ON SCADA- READ METER OFFLINE.","crewAssigned":false,"id":"400601","nbrOut":1,"timeOff":1797787713755},"type":"Feature"}
+{"geometry":{"coordinates":[-92.541045,36.775396],"type":"Point"},"properties":{"comment":"NO HITS ON SCADA- READ METER OFFLINE.","crewAssigned":true,"id":"400601","nbrOut":1,"timeOff":1797787713755},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-93.464486,36.6548],[-93.464827,36.655197],[-93.464738,36.655045],[-93.464486,36.6548]]],"type":"Polygon"},{"coordinates":[-93.464684,36.655009],"type":"Point"}],"type":"GeometryCollection"},"properties":{"comment":"Verified.  Crew will be notified.","crewAssigned":false,"id":"400602","nbrOut":3,"timeOff":1797788653884},"type":"Feature"}
 ]}

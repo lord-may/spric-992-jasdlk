@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-94.320219,46.58984],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797863630000,"ETR":1797875100000,"LOCATION":"Pequot Lakes","ORDERID":"JE.2612.001124","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.666925,46.370024],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797863795000,"ETR":1797875100000,"LOCATION":"Becker Township","ORDERID":"JE.2612.001125","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.829675,46.313914],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":46,"DATEOFF":1797863843000,"ETR":1797871500000,"LOCATION":"Willow River,Kettle River Township","ORDERID":"JE.2612.001126","STATUS":"Assigned"},"type":"Feature"}
 ]}

@@ -1,5 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-92.775829,38.196331],[-92.775721,38.196401],[-92.775757,38.196613],[-92.775856,38.196585],[-92.775829,38.196331]]],"type":"Polygon"},{"coordinates":[-92.775793,38.196479],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"PLANNED OUTAGE-CONSTRUCTION","crewAssigned":true,"estimateTime":1797872400000,"id":"742270","nbrOut":4,"timeOff":1797863400000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.95206,38.234091],"type":"Point"},"properties":{"cause":"CAUSE UNKNOWN","crewAssigned":false,"id":"742302","nbrOut":1,"timeOff":1797864131248},"type":"Feature"},
-{"geometry":{"coordinates":[-92.848646,38.218114],"type":"Point"},"properties":{"cause":"CAUSE UNKNOWN","crewAssigned":true,"id":"742305","nbrOut":7,"timeOff":1797864419811},"type":"Feature"}
+{"geometry":{"coordinates":[-92.95206,38.234091],"type":"Point"},"properties":{"cause":"CAUSE UNKNOWN","crewAssigned":false,"id":"742302","nbrOut":1,"timeOff":1797864131248},"type":"Feature"}
 ]}

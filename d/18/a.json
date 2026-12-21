@@ -1,5 +1,6 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.653011,45.716287],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797866060000,"ETR":1797877800000,"LOCATION":"Millwood Township","ORDERID":"JE.2612.001138","STATUS":"Repairs in Progress"},"type":"Feature"},
 {"geometry":{"coordinates":[-92.096396,46.789018],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":3,"DATEOFF":1797866259000,"ETR":1797874200000,"LOCATION":"Duluth - Downtown Canal Park","ORDERID":"JE.2612.001139","STATUS":"Assigned"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.876635,47.50115],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797868532000,"ETR":1797879600000,"LOCATION":"Chisholm","ORDERID":"JE.2612.001140","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.876635,47.50115],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797868532000,"ETR":1797879600000,"LOCATION":"Chisholm","ORDERID":"JE.2612.001140","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.350047,45.96611],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":3,"DATEOFF":1797869182000,"ETR":1797880500000,"LOCATION":"Little Falls","ORDERID":"JE.2612.001141","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.983987,46.344542],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":1,"DATEOFF":1797869616000,"ETR":1797877800000,"LOCATION":"Birch Creek Township","ORDERID":"JE.2612.001143","STATUS":"Assigned"},"type":"Feature"}
 ]}

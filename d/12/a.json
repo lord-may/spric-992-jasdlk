@@ -4,7 +4,7 @@
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLINTON","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"1"},"type":"Feature"},
@@ -23,7 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"4","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.955315,39.678053],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/22/2026 06:00 PM","INCIDENTID":"1827190","IND":"D","LAT":"39.6780531","LNG":"-83.9553145428712","OutageTime":"12/22/2026 01:34 PM","TOTALCUSTS":"3"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.349634,39.670741],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/22/2026 06:00 PM","INCIDENTID":"1827198","IND":"D","LAT":"39.67074134","LNG":"-83.3496342280786","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"5","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.953018,39.679789],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/22/2026 06:00 PM","INCIDENTID":"1827190","IND":"D","LAT":"39.6797886","LNG":"-83.9530180886758","OutageTime":"12/22/2026 01:34 PM","TOTALCUSTS":"3"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.347338,39.672477],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/22/2026 06:00 PM","INCIDENTID":"1827198","IND":"D","LAT":"39.67247684","LNG":"-83.3473380357417","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.851499,39.404606],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"null","INCIDENTID":"1827209","IND":"D","LAT":"39.40460592","LNG":"-83.8514989953929","OutageTime":"12/22/2026 05:14 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-94.321471,45.963878],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":10,"DATEOFF":1797951660000,"ETR":1797963300000,"LOCATION":"Little Falls Township","ORDERID":"JE.2612.001344","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-94.321471,45.963878],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":10,"DATEOFF":1797951660000,"ETR":1797963300000,"LOCATION":"Little Falls Township","ORDERID":"JE.2612.001344","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.168906,46.733653],"type":"Point"},"properties":{"CAUSE":"Planned","CUSTCOUNT":4,"DATEOFF":1797951846000,"ETR":1797959700000,"LOCATION":"Duluth - Fairmount Irving","ORDERID":"JE.2612.001345","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.439808,46.613793],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797952440000,"ETR":1797960600000,"LOCATION":"Twin Lakes Township","ORDERID":"JE.2612.001357","STATUS":"Assigned"},"type":"Feature"}
 ]}

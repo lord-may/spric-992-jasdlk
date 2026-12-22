@@ -1,11 +1,9 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-85.314431,45.283344],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1797974100000,"id":"1985856","nbrOut":1,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-84.988908,44.844791],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797975900000,"id":"1985857","nbrOut":3,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-85.030689,44.859789],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797975900000,"id":"1985858","nbrOut":1,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-86.055936,42.906941],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797976800000,"id":"1985859","nbrOut":1,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-85.01575,44.975816],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1797970500000,"id":"1985862","nbrOut":4,"planned":false},"type":"Feature"},
+{"geometry":{"coordinates":[-85.01575,44.975816],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797970500000,"id":"1985862","nbrOut":4,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-85.030878,44.823577],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797979500000,"id":"1985864","nbrOut":2,"planned":false},"type":"Feature"},
 {"geometry":{"coordinates":[-85.343698,44.936257],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797979500000,"id":"1985866","nbrOut":1,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-84.745761,44.952032],"type":"Point"},"properties":{"crewAssigned":false,"id":"1985869","nbrOut":1,"planned":false},"type":"Feature"},
-{"geometry":{"coordinates":[-85.372076,43.827441],"type":"Point"},"properties":{"crewAssigned":false,"id":"1985872","nbrOut":1,"planned":false},"type":"Feature"}
+{"geometry":{"coordinates":[-85.372076,43.827441],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797981300000,"id":"1985872","nbrOut":1,"planned":false},"type":"Feature"},
+{"geometry":{"coordinates":[-85.145539,44.751119],"type":"Point"},"properties":{"crewAssigned":true,"estimateTime":1797981300000,"id":"1985873","nbrOut":6,"planned":false},"type":"Feature"}
 ]}

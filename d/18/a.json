@@ -1,9 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.443132,46.605092],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1797907828000,"ETR":1797915600000,"LOCATION":"Twin Lakes Township","ORDERID":"JE.2612.001169","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.468306,46.626155],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797907835000,"ETR":1797915600000,"LOCATION":"Twin Lakes Township","ORDERID":"JE.2612.001170","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.380907,46.622078],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1797907899000,"ETR":1797915600000,"LOCATION":"Wrenshall Township","ORDERID":"JE.2612.001179","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.354153,46.61309],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1797907959000,"ETR":1797915600000,"LOCATION":"Silver Brook Township","ORDERID":"JE.2612.001182","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.539011,46.538473],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":2,"DATEOFF":1797907965000,"ETR":1797915600000,"LOCATION":"Blackhoof Township","ORDERID":"JE.2612.001183","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.384971,46.598831],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797907860000,"ETR":1797915600000,"LOCATION":"Silver Brook Township","ORDERID":"JE.2612.001184","STATUS":"New Outage"},"type":"Feature"},
-{"geometry":{"coordinates":[-92.478931,46.591011],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1797908022000,"ETR":1797915600000,"LOCATION":"Blackhoof Township","ORDERID":"JE.2612.001187","STATUS":"New Outage"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.450974,46.585621],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":12,"DATEOFF":1797907828000,"ETR":1797915600000,"LOCATION":"Twin Lakes Township,Blackhoof Township,Wrenshall Township,Silver Brook Township","ORDERID":"JE.2612.001169","STATUS":"Assigned"},"type":"Feature"}
 ]}

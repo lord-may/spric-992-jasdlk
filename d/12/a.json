@@ -4,7 +4,7 @@
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLINTON","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
@@ -23,6 +23,7 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.140409,39.872942],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/21/2026 08:00 PM","INCIDENTID":"1827051","IND":"D","LAT":"39.87294232","LNG":"-84.1404086743376","OutageTime":"12/21/2026 05:48 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"2","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.135766,39.87644],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/21/2026 10:00 PM","INCIDENTID":"1827051","IND":"D","LAT":"39.87644002","LNG":"-84.135766261944","OutageTime":"12/21/2026 05:48 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.924375,39.454823],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"null","INCIDENTID":"1827058","IND":"D","LAT":"39.45482276","LNG":"-83.9243745793013","OutageTime":"12/21/2026 07:57 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

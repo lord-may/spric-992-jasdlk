@@ -4,7 +4,7 @@
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CLINTON","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CLINTON","TotOut":"2"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"3"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"2"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -24,9 +24,8 @@
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"TotalOut":"5","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.139995,39.873254],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/21/2026 10:00 PM","INCIDENTID":"1827051","IND":"D","LAT":"39.87325382","LNG":"-84.1399952279412","OutageTime":"12/21/2026 05:48 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.928576,39.451637],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"12/21/2026 10:00 PM","INCIDENTID":"1827058","IND":"D","LAT":"39.45163656","LNG":"-83.9285758405099","OutageTime":"12/21/2026 07:57 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.008451,39.795977],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/21/2026 11:00 PM","INCIDENTID":"1827059","IND":"D","LAT":"39.79597714","LNG":"-84.0084513772953","OutageTime":"12/21/2026 08:06 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.163172,39.788414],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1827060","IND":"D","LAT":"39.78841368","LNG":"-84.1631716107165","OutageTime":"12/21/2026 08:12 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.182967,39.903432],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1827061","IND":"D","LAT":"39.90343155","LNG":"-84.1829671491022","OutageTime":"12/21/2026 08:13 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":{"coordinates":[-83.926417,39.453274],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"12/21/2026 10:00 PM","INCIDENTID":"1827058","IND":"D","LAT":"39.45327416","LNG":"-83.9264165330731","OutageTime":"12/21/2026 07:57 PM","TOTALCUSTS":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.00628,39.797615],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/21/2026 11:00 PM","INCIDENTID":"1827059","IND":"D","LAT":"39.79761474","LNG":"-84.0062804638112","OutageTime":"12/21/2026 08:06 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.161001,39.790051],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/21/2026 11:00 PM","INCIDENTID":"1827060","IND":"D","LAT":"39.79005128","LNG":"-84.1610009543971","OutageTime":"12/21/2026 08:12 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.180793,39.905069],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/21/2026 11:00 PM","INCIDENTID":"1827061","IND":"D","LAT":"39.90506915","LNG":"-84.1807925711158","OutageTime":"12/21/2026 08:13 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

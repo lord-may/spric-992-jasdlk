@@ -5,7 +5,7 @@
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"DARKE","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"GREENE","TotOut":"3"},"type":"Feature"},
@@ -14,7 +14,7 @@
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MIAMI","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"4"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
@@ -23,10 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"10","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.951581,39.680874],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/22/2026 04:00 PM","INCIDENTID":"1827190","IND":"D","LAT":"39.6808744","LNG":"-83.9515813327177","OutageTime":"12/22/2026 01:34 PM","TOTALCUSTS":"3"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.50687,40.179039],"type":"Point"},"properties":{"COUNTY":"DARKE","EstimateTime":"12/22/2026 05:00 PM","INCIDENTID":"1827196","IND":"D","LAT":"40.17903914","LNG":"-84.5068696225455","OutageTime":"12/22/2026 02:38 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.345901,39.673563],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/22/2026 06:00 PM","INCIDENTID":"1827198","IND":"D","LAT":"39.67356264","LNG":"-83.3459014436129","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.19696,40.060739],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"12/22/2026 05:00 PM","INCIDENTID":"1827199","IND":"D","LAT":"40.0607389","LNG":"-84.1969595305029","OutageTime":"12/22/2026 02:53 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.17283,39.713143],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/22/2026 05:00 PM","INCIDENTID":"1827202","IND":"D","LAT":"39.71314312","LNG":"-84.1728303807552","OutageTime":"12/22/2026 03:07 PM","TOTALCUSTS":"4"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"8","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.952041,39.680527],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/22/2026 04:00 PM","INCIDENTID":"1827190","IND":"D","LAT":"39.6805273","LNG":"-83.9520406235568","OutageTime":"12/22/2026 01:34 PM","TOTALCUSTS":"3"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.346361,39.673216],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/22/2026 06:00 PM","INCIDENTID":"1827198","IND":"D","LAT":"39.67321554","LNG":"-83.3463606820803","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.17329,39.712796],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/22/2026 05:00 PM","INCIDENTID":"1827202","IND":"D","LAT":"39.71279602","LNG":"-84.1732899029622","OutageTime":"12/22/2026 03:07 PM","TOTALCUSTS":"4"},"type":"Feature"}
 ]}

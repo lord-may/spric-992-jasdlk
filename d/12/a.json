@@ -8,7 +8,7 @@
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"1"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"GREENE","TotOut":"9"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"GREENE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HARDIN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,6 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"10","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.955809,39.677679],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/23/2026 02:00 AM","INCIDENTID":"1827190","IND":"D","LAT":"39.6776793","LNG":"-83.9558091637749","OutageTime":"12/22/2026 01:34 PM","TOTALCUSTS":"9"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.350129,39.670368],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/23/2026 12:00 AM","INCIDENTID":"1827198","IND":"D","LAT":"39.67036754","LNG":"-83.350128792582","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.349493,39.670848],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/23/2026 12:00 AM","INCIDENTID":"1827198","IND":"D","LAT":"39.67084814","LNG":"-83.3494929239348","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"57"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,6 +23,7 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"1","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.350247,39.670279],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/23/2026 05:00 AM","INCIDENTID":"1827198","IND":"D","LAT":"39.67027854","LNG":"-83.3502465460352","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"58","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.19846,39.738445],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/23/2026 04:00 AM","INCIDENTID":"299991","IND":"T","LAT":"39.7384447104092","LNG":"-84.1984595291413","OutageTime":"12/23/2026 02:24 AM","TOTALCUSTS":"57"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.35007,39.670412],"type":"Point"},"properties":{"COUNTY":"FAYETTE","EstimateTime":"12/23/2026 05:00 AM","INCIDENTID":"1827198","IND":"D","LAT":"39.67041204","LNG":"-83.3500699158554","OutageTime":"12/22/2026 02:51 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

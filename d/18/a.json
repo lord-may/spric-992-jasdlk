@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-93.87871,46.426974],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1798018844000,"ETR":1798037100000,"LOCATION":"Deerwood Township","ORDERID":"JE.2612.001413","STATUS":"Assigned"},"type":"Feature"}
+{"geometry":{"coordinates":[-93.87871,46.426974],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1798018844000,"ETR":1798037100000,"LOCATION":"Deerwood Township","ORDERID":"JE.2612.001413","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.101641,46.825292],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":9,"DATEOFF":1798033276000,"ETR":1798040700000,"LOCATION":"Duluth - Kenwood","ORDERID":"JE.2612.001415","STATUS":"Assigned"},"type":"Feature"},
+{"geometry":{"coordinates":[-92.110382,46.900558],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1798033500000,"ETR":1798041600000,"LOCATION":"Rice Lake","ORDERID":"JE.2612.001417","STATUS":"Assigned"},"type":"Feature"}
 ]}

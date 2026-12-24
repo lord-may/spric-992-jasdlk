@@ -1,3 +1,3 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[0,0],"type":"Point"},"properties":{"CrewStatus":null,"CustomerAffected":null,"OutageLatitude":0,"OutageLongitude":0,"OutageStatus":null,"Outagedate":null,"OutagedateDB":"0001-01-01T00:00:00","Outageid":null,"RestorationTime":null,"Restorationdate":null,"RestorationdateDB":"0001-01-01T00:00:00","ZipCode":null},"type":"Feature"}
+{"geometry":{"coordinates":[-89.422983,43.062449],"type":"Point"},"properties":{"CrewStatus":null,"CustomerAffected":1,"OutageLatitude":43.0624491971329,"OutageLongitude":-89.42298349077,"OutageStatus":"D","Outagedate":"December 24, 2026 00:00","OutagedateDB":"2026-12-24T00:00:20","Outageid":22928,"RestorationTime":"5","Restorationdate":"December 24, 2026 05:00","RestorationdateDB":"2026-12-24T05:00:00","ZipCode":"53711"},"type":"Feature"}
 ]}

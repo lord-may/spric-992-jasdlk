@@ -8,7 +8,7 @@
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"GREENE","TotOut":"158"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"GREENE","TotOut":"157"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HARDIN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
@@ -23,12 +23,11 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"203","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.004451,39.77615],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/24/2026 01:00 AM","INCIDENTID":"300011","IND":"T","LAT":"39.7761496981924","LNG":"-84.004450955997","OutageTime":"12/23/2026 06:39 PM","TOTALCUSTS":"156"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.022389,39.851254],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/24/2026 02:00 AM","INCIDENTID":"1827305","IND":"D","LAT":"39.8512539","LNG":"-84.0223890159819","OutageTime":"12/23/2026 03:39 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.445206,39.698325],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/24/2026 01:00 AM","INCIDENTID":"1827343","IND":"D","LAT":"39.69832509","LNG":"-84.4452063403173","OutageTime":"12/23/2026 07:07 PM","TOTALCUSTS":"9"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.855711,39.798947],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/24/2026 01:00 AM","INCIDENTID":"1827366","IND":"D","LAT":"39.79894668","LNG":"-83.8557113122534","OutageTime":"12/23/2026 10:33 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.889009,39.512418],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"12/24/2026 02:00 AM","INCIDENTID":"1827371","IND":"D","LAT":"39.51241836","LNG":"-83.8890086775096","OutageTime":"12/23/2026 11:00 PM","TOTALCUSTS":"22"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.322417,40.255191],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/24/2026 02:00 AM","INCIDENTID":"1827374","IND":"D","LAT":"40.25519135","LNG":"-84.3224168100312","OutageTime":"12/23/2026 11:09 PM","TOTALCUSTS":"12"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.113829,39.75783],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/24/2026 04:00 AM","INCIDENTID":"1827375","IND":"D","LAT":"39.75783004","LNG":"-84.1138289720051","OutageTime":"12/24/2026 12:15 AM","TOTALCUSTS":"2"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"202","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.999273,39.780057],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/24/2026 01:00 AM","INCIDENTID":"300011","IND":"T","LAT":"39.7800567981924","LNG":"-83.9992730193771","OutageTime":"12/23/2026 06:39 PM","TOTALCUSTS":"156"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.017205,39.855161],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/24/2026 02:00 AM","INCIDENTID":"1827305","IND":"D","LAT":"39.855161","LNG":"-84.0172049798411","OutageTime":"12/23/2026 03:39 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.440035,39.702232],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/24/2026 03:00 AM","INCIDENTID":"1827343","IND":"D","LAT":"39.70223219","LNG":"-84.4400346990702","OutageTime":"12/23/2026 07:07 PM","TOTALCUSTS":"9"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.883852,39.516325],"type":"Point"},"properties":{"COUNTY":"CLINTON","EstimateTime":"12/24/2026 02:00 AM","INCIDENTID":"1827371","IND":"D","LAT":"39.51632546","LNG":"-83.8838519719498","OutageTime":"12/23/2026 11:00 PM","TOTALCUSTS":"22"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.3172,40.259098],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/24/2026 02:00 AM","INCIDENTID":"1827374","IND":"D","LAT":"40.25909845","LNG":"-84.3171995561051","OutageTime":"12/23/2026 11:09 PM","TOTALCUSTS":"12"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.108653,39.761737],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/24/2026 04:00 AM","INCIDENTID":"1827375","IND":"D","LAT":"39.76173714","LNG":"-84.1086525195886","OutageTime":"12/24/2026 12:15 AM","TOTALCUSTS":"2"},"type":"Feature"}
 ]}

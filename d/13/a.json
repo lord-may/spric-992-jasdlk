@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-86.82499,41.67695],"type":"Point"},"properties":{"affected":5,"cause":"Not Yet Determined","city":"LA PORTE","comment":"Not Yet Determined","lat":41.67695,"lng":-86.82499,"maxAffected":5,"reported":"2026-12-23T17:07:00","restore":"2026-12-23T20:15:00Z","status":"Crew Assigned","stormMode":false,"zip":"46350"},"type":"Feature"}
+{"geometry":{"coordinates":[-86.82499,41.67695],"type":"Point"},"properties":{"affected":5,"cause":"Not Yet Determined","city":"LA PORTE","comment":"Not Yet Determined","lat":41.67695,"lng":-86.82499,"maxAffected":5,"reported":"2026-12-23T17:07:00","restore":"2026-12-23T20:00:00Z","status":"Crew On-site","stormMode":false,"zip":"46350"},"type":"Feature"},
+{"geometry":{"coordinates":[-87.516221,41.502963],"type":"Point"},"properties":{"affected":8,"cause":"Not Yet Determined","city":"DYER","comment":"Not Yet Determined","lat":41.502963,"lng":-87.516221,"maxAffected":8,"reported":"2026-12-23T18:04:00","restore":"2026-12-23T20:45:00Z","status":"Crew Assigned","stormMode":false,"zip":"46311"},"type":"Feature"}
 ]}

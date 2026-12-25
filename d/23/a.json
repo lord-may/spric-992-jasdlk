@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"geometries":[{"coordinates":[[[-93.229541,45.873459],[-93.211521,45.874259],[-93.219767,45.875992],[-93.222318,45.876498],[-93.226334,45.876467],[-93.229541,45.873459]]],"type":"Polygon"},{"coordinates":[-93.222076,45.874885],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"estimateTime":1798249500000,"id":"733619","nbrOut":6,"timeOff":1798240973000},"type":"Feature"}
+{"geometry":{"geometries":[{"coordinates":[[[-93.229541,45.873459],[-93.211521,45.874259],[-93.219767,45.875992],[-93.222318,45.876498],[-93.226334,45.876467],[-93.229541,45.873459]]],"type":"Polygon"},{"coordinates":[-93.222076,45.874885],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":true,"estimateTime":1798249500000,"id":"733619","nbrOut":6,"timeOff":1798240973000},"type":"Feature"},
+{"geometry":{"coordinates":[-92.326967,46.595201],"type":"Point"},"properties":{"cause":"Unknown Cause,Overhead Equipment","crewAssigned":true,"estimateTime":1798251300000,"id":"733620","nbrOut":1,"timeOff":1798242222000},"type":"Feature"}
 ]}

@@ -13,9 +13,9 @@
 {"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MERCER","TotOut":"343"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MERCER","TotOut":"1156"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"347","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.584053,40.112305],"type":"Point"},"properties":{"COUNTY":"DARKE","EstimateTime":"12/25/2026 12:00 PM","INCIDENTID":"1827560","IND":"D","LAT":"40.11230477","LNG":"-84.5840526145301","OutageTime":"12/25/2026 03:04 AM","TOTALCUSTS":"4"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.599218,40.491114],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/25/2026 09:00 AM","INCIDENTID":"1827568","IND":"D","LAT":"40.49111384","LNG":"-84.5992175913481","OutageTime":"12/25/2026 03:02 AM","TOTALCUSTS":"343"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"1161","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.582179,40.113711],"type":"Point"},"properties":{"COUNTY":"DARKE","EstimateTime":"12/25/2026 12:00 PM","INCIDENTID":"1827560","IND":"D","LAT":"40.11371097","LNG":"-84.5821791910132","OutageTime":"12/25/2026 03:04 AM","TOTALCUSTS":"4"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.597333,40.49252],"type":"Point"},"properties":{"COUNTY":"MERCER","EstimateTime":"12/25/2026 09:00 AM","INCIDENTID":"1827568","IND":"D","LAT":"40.49252004","LNG":"-84.5973328110246","OutageTime":"12/25/2026 03:02 AM","TOTALCUSTS":"1156"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.219968,39.745472],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1827580","IND":"D","LAT":"39.74547193","LNG":"-84.2199681326211","OutageTime":"12/25/2026 09:14 AM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

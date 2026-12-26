@@ -5,7 +5,7 @@
 {"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"DARKE","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DELAWARE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"FAYETTE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"GREENE","TotOut":"1"},"type":"Feature"},
@@ -23,10 +23,11 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"12","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.745939,40.357715],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827655","IND":"D","LAT":"40.35771519","LNG":"-83.7459391911962","OutageTime":"12/26/2026 10:12 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.02495,39.734887],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827657","IND":"D","LAT":"39.73488745","LNG":"-84.024950492492","OutageTime":"12/26/2026 10:28 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.136073,39.627634],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827658","IND":"D","LAT":"39.62763377","LNG":"-84.1360731169242","OutageTime":"12/26/2026 10:32 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.23267,39.674035],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/26/2026 02:00 PM","INCIDENTID":"1827659","IND":"D","LAT":"39.67403507","LNG":"-84.2326698264971","OutageTime":"12/26/2026 10:29 AM","TOTALCUSTS":"8"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.241873,39.875567],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"null","INCIDENTID":"1827661","IND":"D","LAT":"39.87556661","LNG":"-84.2418733559266","OutageTime":"12/26/2026 11:06 AM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"13","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.744416,40.358854],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827655","IND":"D","LAT":"40.35885439","LNG":"-83.7444155291605","OutageTime":"12/26/2026 10:12 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.023442,39.736027],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827657","IND":"D","LAT":"39.73602665","LNG":"-84.0234417582482","OutageTime":"12/26/2026 10:28 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.134567,39.628773],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827658","IND":"D","LAT":"39.62877297","LNG":"-84.1345669048163","OutageTime":"12/26/2026 10:32 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.231163,39.675174],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/26/2026 02:00 PM","INCIDENTID":"1827659","IND":"D","LAT":"39.67517427","LNG":"-84.2311625249593","OutageTime":"12/26/2026 10:29 AM","TOTALCUSTS":"8"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.240361,39.876706],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827661","IND":"D","LAT":"39.87670581","LNG":"-84.2403612921318","OutageTime":"12/26/2026 11:06 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.62164,40.109431],"type":"Point"},"properties":{"COUNTY":"DARKE","EstimateTime":"null","INCIDENTID":"1827663","IND":"D","LAT":"40.10943056","LNG":"-84.6216404507955","OutageTime":"12/26/2026 11:30 AM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

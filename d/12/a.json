@@ -15,7 +15,7 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"9"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
@@ -23,8 +23,10 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"3","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.715805,39.594423],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827654","IND":"D","LAT":"39.59442288","LNG":"-83.7158047435845","OutageTime":"12/26/2026 09:52 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.742892,40.359994],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827655","IND":"D","LAT":"40.35999359","LNG":"-83.7428918671248","OutageTime":"12/26/2026 10:12 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.021933,39.737166],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827657","IND":"D","LAT":"39.73716585","LNG":"-84.0219330240044","OutageTime":"12/26/2026 10:28 AM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"12","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.721144,39.590382],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827654","IND":"D","LAT":"39.59038228","LNG":"-83.7211441405616","OutageTime":"12/26/2026 09:52 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.748296,40.355953],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827655","IND":"D","LAT":"40.35595299","LNG":"-83.7482961059076","OutageTime":"12/26/2026 10:12 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.027284,39.733125],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827657","IND":"D","LAT":"39.73312525","LNG":"-84.0272843157754","OutageTime":"12/26/2026 10:28 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.138403,39.625872],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/26/2026 01:00 PM","INCIDENTID":"1827658","IND":"D","LAT":"39.62587157","LNG":"-84.1384030387786","OutageTime":"12/26/2026 10:32 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.235001,39.672273],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/26/2026 02:00 PM","INCIDENTID":"1827659","IND":"D","LAT":"39.67227287","LNG":"-84.2350014335633","OutageTime":"12/26/2026 10:29 AM","TOTALCUSTS":"8"},"type":"Feature"}
 ]}

@@ -1,6 +1,4 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"coordinates":[-92.980097,45.50711],"type":"Point"},"properties":{"cause":"Faulted Secondary Cable","crewAssigned":true,"estimateTime":1798409700000,"id":"733667","nbrOut":1,"timeOff":1798400099000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.980034,45.507261],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":false,"estimateTime":1798418700000,"id":"733670","nbrOut":1,"timeOff":1798410186000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.980034,45.507261],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1798420500000,"id":"733671","nbrOut":1,"timeOff":1798410924000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.980007,45.506915],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1798420500000,"id":"733672","nbrOut":1,"timeOff":1798411495730},"type":"Feature"}
+{"geometry":{"coordinates":[-92.980034,45.507261],"type":"Point"},"properties":{"cause":"Switching Not Planned","crewAssigned":true,"estimateTime":1798420500000,"id":"733671","nbrOut":1,"timeOff":1798410924000},"type":"Feature"}
 ]}

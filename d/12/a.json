@@ -15,16 +15,15 @@
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"6"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"ROSS","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"SHELBY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"WARREN","TotOut":"2"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"25","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.74793,40.122464],"type":"Point"},"properties":{"COUNTY":"CHAMPAIGN","EstimateTime":"12/27/2026 12:00 PM","INCIDENTID":"1827726","IND":"D","LAT":"40.12246399","LNG":"-83.7479301066788","OutageTime":"12/27/2026 09:08 AM","TOTALCUSTS":"17"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.225568,39.832529],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/27/2026 01:00 PM","INCIDENTID":"1827728","IND":"D","LAT":"39.83252911","LNG":"-84.2255675867821","OutageTime":"12/27/2026 09:35 AM","TOTALCUSTS":"6"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.071947,39.544791],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/27/2026 12:00 PM","INCIDENTID":"1827730","IND":"D","LAT":"39.54479082","LNG":"-84.0719471892601","OutageTime":"12/27/2026 09:47 AM","TOTALCUSTS":"2"},"type":"Feature"}
+{"geometry":null,"properties":{"County":"WARREN","TotOut":"4"},"type":"Feature"},
+{"geometry":null,"properties":{"TotalOut":"21","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.746282,40.123701],"type":"Point"},"properties":{"COUNTY":"CHAMPAIGN","EstimateTime":"12/27/2026 12:00 PM","INCIDENTID":"1827726","IND":"D","LAT":"40.12370109","LNG":"-83.7462816749814","OutageTime":"12/27/2026 09:08 AM","TOTALCUSTS":"17"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.070314,39.546028],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/27/2026 12:00 PM","INCIDENTID":"1827730","IND":"D","LAT":"39.54602792","LNG":"-84.0703136277023","OutageTime":"12/27/2026 09:47 AM","TOTALCUSTS":"4"},"type":"Feature"}
 ]}

@@ -11,7 +11,7 @@
 {"geometry":null,"properties":{"County":"GREENE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HARDIN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"HIGHLAND","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"LOGAN","TotOut":"73"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"LOGAN","TotOut":"71"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
@@ -23,8 +23,6 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"73","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.746758,40.367703],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/26/2026 10:00 PM","INCIDENTID":"1827685","IND":"D","LAT":"40.36770303","LNG":"-83.7467577600897","OutageTime":"12/26/2026 07:28 PM","TOTALCUSTS":"71"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.743946,40.377213],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"null","INCIDENTID":"1827687","IND":"D","LAT":"40.37721318","LNG":"-83.7439456488953","OutageTime":"12/26/2026 07:39 PM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.744551,40.372631],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"null","INCIDENTID":"1827690","IND":"D","LAT":"40.37263115","LNG":"-83.744551134499","OutageTime":"12/26/2026 07:41 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"71","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-83.746413,40.367961],"type":"Point"},"properties":{"COUNTY":"LOGAN","EstimateTime":"12/26/2026 10:00 PM","INCIDENTID":"1827685","IND":"D","LAT":"40.36796113","LNG":"-83.7464125085296","OutageTime":"12/26/2026 07:28 PM","TOTALCUSTS":"71"},"type":"Feature"}
 ]}

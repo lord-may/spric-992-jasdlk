@@ -1,3 +1,5 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-92.883659,47.494528],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1798479840000,"ETR":1798491600000,"LOCATION":"Chisholm","ORDERID":"JE.2612.001644","STATUS":"Repairs in Progress"},"type":"Feature"}
+{"geometry":{"coordinates":[-92.883659,47.494528],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1798479840000,"ETR":1798491600000,"LOCATION":"Chisholm","ORDERID":"JE.2612.001644","STATUS":"Repairs in Progress"},"type":"Feature"},
+{"geometry":{"coordinates":[-94.271762,46.696019],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":1,"DATEOFF":1798484580000,"ETR":1798496100000,"LOCATION":"Ideal Township","ORDERID":"JE.2612.001647","STATUS":"New Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-95.025281,46.92136],"type":"Point"},"properties":{"CAUSE":null,"CUSTCOUNT":3,"DATEOFF":1798485022000,"ETR":1798496100000,"LOCATION":"Park Rapids","ORDERID":"JE.2612.001648","STATUS":"Assigned"},"type":"Feature"}
 ]}

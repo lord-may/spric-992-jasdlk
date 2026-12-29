@@ -22,9 +22,9 @@
 {"geometry":null,"properties":{"County":"SHELBY","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"WARREN","TotOut":"1"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"34","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.252613,39.65166],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/29/2026 12:00 PM","INCIDENTID":"1827950","IND":"D","LAT":"39.65166007","LNG":"-84.2526131304305","OutageTime":"12/29/2026 10:25 AM","TOTALCUSTS":"32"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.135818,40.300529],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/29/2026 01:00 PM","INCIDENTID":"1827953","IND":"D","LAT":"40.30052852","LNG":"-84.1358181377577","OutageTime":"12/29/2026 10:49 AM","TOTALCUSTS":"1"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.165735,39.580729],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"null","INCIDENTID":"1827957","IND":"D","LAT":"39.58072889","LNG":"-84.1657348603715","OutageTime":"12/29/2026 11:12 AM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"County":"WARREN","TotOut":"2"},"type":"Feature"},
+{"geometry":null,"properties":{"TotalOut":"35","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.256498,39.648723],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/29/2026 12:00 PM","INCIDENTID":"1827950","IND":"D","LAT":"39.64872307","LNG":"-84.2564976695558","OutageTime":"12/29/2026 10:25 AM","TOTALCUSTS":"32"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.139743,40.297592],"type":"Point"},"properties":{"COUNTY":"SHELBY","EstimateTime":"12/29/2026 01:00 PM","INCIDENTID":"1827953","IND":"D","LAT":"40.29759152","LNG":"-84.1397426214478","OutageTime":"12/29/2026 10:49 AM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.169615,39.577792],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"12/29/2026 01:00 PM","INCIDENTID":"1827957","IND":"D","LAT":"39.57779189","LNG":"-84.1696151141584","OutageTime":"12/29/2026 11:10 AM","TOTALCUSTS":"2"},"type":"Feature"}
 ]}

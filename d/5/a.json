@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-86.39216,42.14552],"type":"Point"},"properties":{"cause":{"EN-US":"PLANNED MAINTENANCE","es-US":"PLANIFICADO MANTENIMIENTO","orig":"PLANNED MAINTENANCE"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Assessing","es-US":"Evaluar","orig":"Dispatched"},"cust_a":{"mask":5,"val":4},"etr":"2026-12-29T18:30:00Z","etr_confidence":null,"inc_id":"2772331","n_out":1,"start_time":"2026-12-29T14:00Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-85.66171,40.55484],"type":"Point"},"properties":{"cause":null,"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Assessing","es-US":"Evaluar","orig":"Dispatched"},"cust_a":{"mask":5,"val":4},"etr":"2026-12-29T19:00:00Z","etr_confidence":null,"inc_id":"2772341","n_out":1,"start_time":"2026-12-29T14:13Z","title":"Area Outage"},"type":"Feature"}
 ]}

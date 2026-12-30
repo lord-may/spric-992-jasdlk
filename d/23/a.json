@@ -1,5 +1,7 @@
 {"type":"FeatureCollection","features":[
 {"geometry":{"geometries":[{"coordinates":[[[-93.54361,46.122421],[-93.543062,46.122433],[-93.543646,46.12277],[-93.54361,46.122421]]],"type":"Polygon"},{"coordinates":[-93.543439,46.122539],"type":"Point"}],"type":"GeometryCollection"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1798645500000,"id":"733766","nbrOut":5,"timeOff":1798641900000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.970494,45.55693],"type":"Point"},"properties":{"crewAssigned":false,"estimateTime":1798654500000,"id":"733770","nbrOut":1,"timeOff":1798645202000},"type":"Feature"},
-{"geometry":{"coordinates":[-92.784228,46.119127],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1798655400000,"id":"733771","nbrOut":1,"timeOff":1798646979135},"type":"Feature"}
+{"geometry":{"coordinates":[-92.970494,45.55693],"type":"Point"},"properties":{"cause":"Member Equipment- No ECE outage","crewAssigned":true,"estimateTime":1798654500000,"id":"733770","nbrOut":1,"timeOff":1798645202000},"type":"Feature"},
+{"geometry":{"coordinates":[-92.784228,46.119127],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1798655400000,"id":"733771","nbrOut":1,"timeOff":1798646979135},"type":"Feature"},
+{"geometry":{"coordinates":[-93.638966,45.589559],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1798656300000,"id":"733772","nbrOut":1,"timeOff":1798648052619},"type":"Feature"},
+{"geometry":{"coordinates":[-93.588346,45.834792],"type":"Point"},"properties":{"cause":"Planned Maintenance/Construction, Overhead Equipment","crewAssigned":true,"estimateTime":1798656300000,"id":"733773","nbrOut":1,"timeOff":1798648188000},"type":"Feature"}
 ]}

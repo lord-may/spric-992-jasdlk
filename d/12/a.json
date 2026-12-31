@@ -2,7 +2,7 @@
 {"geometry":null,"properties":{"County":"AUGLAIZE","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BROWN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"BUTLER","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"1"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"CHAMPAIGN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLARK","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"CLINTON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"DARKE","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,6 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"1604","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.135933,39.647389],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/31/2026 05:00 AM","INCIDENTID":"300071","IND":"T","LAT":"39.6473887486272","LNG":"-84.1359329937627","OutageTime":"12/31/2026 03:31 AM","TOTALCUSTS":"1603"},"type":"Feature"},
-{"geometry":{"coordinates":[-83.737741,40.107348],"type":"Point"},"properties":{"COUNTY":"CHAMPAIGN","EstimateTime":"12/31/2026 04:00 AM","INCIDENTID":"1828106","IND":"D","LAT":"40.10734813","LNG":"-83.7377414926149","OutageTime":"12/30/2026 10:38 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"1603","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.132578,39.649925],"type":"Point"},"properties":{"COUNTY":"MONTGOMERY","EstimateTime":"12/31/2026 05:00 AM","INCIDENTID":"300071","IND":"T","LAT":"39.6499252486272","LNG":"-84.1325782551986","OutageTime":"12/31/2026 03:31 AM","TOTALCUSTS":"1603"},"type":"Feature"}
 ]}

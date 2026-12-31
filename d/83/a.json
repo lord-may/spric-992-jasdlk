@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-95.371358,37.911009],"type":"Point"},"properties":{"comment":"Member is cutting trees power will be off until after the first of the year.","crewAssigned":false,"estimateTime":1798744500000,"id":"488564","nbrOut":1,"planned":false,"timeOff":1798737101000},"type":"Feature"}
+{"geometry":{"coordinates":[-95.371358,37.911009],"type":"Point"},"properties":{"comment":"Member is cutting trees power will be off until after the first of the year.","crewAssigned":false,"estimateTime":1798744500000,"id":"488564","nbrOut":1,"planned":false,"timeOff":1798737101000},"type":"Feature"},
+{"geometry":{"geometries":[{"coordinates":[[[-95.017017,37.564439],[-94.994326,37.569373],[-94.986618,37.617397],[-95.047677,37.676049],[-95.086951,37.643642],[-95.084759,37.597635],[-95.074788,37.588139],[-95.017017,37.564439]]],"type":"Polygon"},{"coordinates":[-95.038281,37.615611],"type":"Point"}],"type":"GeometryCollection"},"properties":{"crewAssigned":false,"estimateTime":1798755300000,"id":"488567","nbrOut":68,"planned":false,"timeOff":1798747538000},"type":"Feature"}
 ]}

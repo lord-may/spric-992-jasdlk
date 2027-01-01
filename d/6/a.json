@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-
+{"geometry":{"coordinates":[-94.91442,39.29938],"type":"Point"},"properties":{"cause":{"EN-US":"Unidentified"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Awaiting Assignment"},"cust_a":{"mask":5,"val":4},"etr":"2027-01-01T14:00:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2027-01-01T12:21:02Z","title":"Area Outage"},"type":"Feature"},
+{"geometry":{"coordinates":[-97.35511,37.68463],"type":"Point"},"properties":{"cause":{"EN-US":"Unidentified"},"cluster":false,"comments":null,"crew_icon":false,"crew_status":{"EN-US":"Work in Progress","orig":"Enroute"},"cust_a":{"mask":5,"val":4},"etr":"2027-01-01T14:15:00Z","etr_confidence":null,"inc_id":null,"n_out":1,"start_time":"2027-01-01T12:30:02Z","title":"Area Outage"},"type":"Feature"}
 ]}

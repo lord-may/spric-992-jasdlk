@@ -1,9 +1,7 @@
 {"type":"FeatureCollection","features":[
-{"geometry":null,"properties":{"TotalOut":"69","UMTime":"","UMessage":""},"type":"Feature"},
+{"geometry":null,"properties":{"TotalOut":"14","UMTime":"","UMessage":""},"type":"Feature"},
 {"geometry":{"coordinates":[-86.124051,39.844214],"type":"Point"},"properties":{"CustAffected":"1","Etr":"01/02/2027 08:00 AM","IncidentId":"6b3890f4de14bd525e0cfb76","Lat":"39.844213900479104","Long":"-86.1240506","OutageStart":"01/02/2027 12:53 AM","outageType":"OUTAGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-86.328362,39.742377],"type":"Point"},"properties":{"CustAffected":"8","Etr":"01/02/2027 12:30 PM","IncidentId":"6b38edafde14bd525e0cfcce","Lat":"39.742376513718646","Long":"-86.32836180996512","OutageStart":"01/02/2027 07:28 AM","outageType":"OUTAGE"},"type":"Feature"},
 {"geometry":{"coordinates":[-86.062135,39.894595],"type":"Point"},"properties":{"CustAffected":"4","Etr":"01/02/2027 02:30 PM","IncidentId":"6b3907acde14bd525e0cfedc","Lat":"39.89459493330407","Long":"-86.0621349","OutageStart":"01/02/2027 09:19 AM","outageType":"OUTAGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-86.092622,39.789226],"type":"Point"},"properties":{"CustAffected":"1","Etr":"01/02/2027 03:00 PM","IncidentId":"6b390d54de14bd525e0d000a","Lat":"39.789226097924725","Long":"-86.092622","OutageStart":"01/02/2027 09:43 AM","outageType":"OUTAGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-86.119293,39.899326],"type":"Point"},"properties":{"CustAffected":"1","Etr":"01/02/2027 03:00 PM","IncidentId":"6b390e07de14bd525e0d0021","Lat":"39.899326485557054","Long":"-86.1192931","OutageStart":"01/02/2027 09:46 AM","outageType":"OUTAGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-86.043953,39.78248],"type":"Point"},"properties":{"CustAffected":"54","Etr":"01/02/2027 03:00 PM","IncidentId":"6b390eb6de14bd525e0d0038","Lat":"39.78247986903023","Long":"-86.04395338934287","OutageStart":"01/02/2027 09:49 AM","outageType":"OUTAGE"},"type":"Feature"}
+{"geometry":{"coordinates":[-86.092622,39.789226],"type":"Point"},"properties":{"CustAffected":"1","Etr":"01/02/2027 03:00 PM","IncidentId":"6b390d54de14bd525e0d000a","Lat":"39.789226097924725","Long":"-86.092622","OutageStart":"01/02/2027 09:43 AM","outageType":"OUTAGE"},"type":"Feature"}
 ]}

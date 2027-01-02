@@ -1,5 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":null,"properties":{"TotalOut":"2","UMTime":"","UMessage":""},"type":"Feature"},
-{"geometry":{"coordinates":[-85.930934,39.887381],"type":"Point"},"properties":{"CustAffected":"1","Etr":"01/02/2027 06:00 PM","IncidentId":"6b3934bcde14bd525e0d1b0d","Lat":"39.887380799282134","Long":"-85.930934","OutageStart":"01/02/2027 12:32 PM","outageType":"OUTAGE"},"type":"Feature"},
-{"geometry":{"coordinates":[-86.025179,39.834963],"type":"Point"},"properties":{"CustAffected":"1","Etr":"01/02/2027 06:00 PM","IncidentId":"6b39358fde14bd525e0d1b35","Lat":"39.83496324168908","Long":"-86.02517862","OutageStart":"01/02/2027 12:36 PM","outageType":"OUTAGE"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"1","UMTime":"","UMessage":""},"type":"Feature"},
+{"geometry":{"coordinates":[-85.930934,39.887381],"type":"Point"},"properties":{"CustAffected":"1","Etr":"01/02/2027 06:00 PM","IncidentId":"6b3934bcde14bd525e0d1b0d","Lat":"39.887380799282134","Long":"-85.930934","OutageStart":"01/02/2027 12:32 PM","outageType":"OUTAGE"},"type":"Feature"}
 ]}

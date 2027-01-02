@@ -14,7 +14,7 @@
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MIAMI","TotOut":"1"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
@@ -23,7 +23,8 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"2"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"3","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.039721,39.352853],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"01/02/2027 03:00 PM","INCIDENTID":"1828318","IND":"D","LAT":"39.35285316","LNG":"-84.0397206046817","OutageTime":"01/02/2027 11:41 AM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.068263,39.753475],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"01/02/2027 03:00 PM","INCIDENTID":"1828324","IND":"D","LAT":"39.75347512","LNG":"-84.0682625528373","OutageTime":"01/02/2027 12:39 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"4","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.037342,39.35466],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"01/02/2027 03:00 PM","INCIDENTID":"1828318","IND":"D","LAT":"39.35465986","LNG":"-84.0373420067961","OutageTime":"01/02/2027 11:41 AM","TOTALCUSTS":"2"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.065869,39.755282],"type":"Point"},"properties":{"COUNTY":"GREENE","EstimateTime":"01/02/2027 03:00 PM","INCIDENTID":"1828324","IND":"D","LAT":"39.75528182","LNG":"-84.0658691131315","OutageTime":"01/02/2027 12:39 PM","TOTALCUSTS":"1"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.181494,39.942202],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"01/02/2027 05:00 PM","INCIDENTID":"1828328","IND":"D","LAT":"39.94220224","LNG":"-84.1814940637181","OutageTime":"01/02/2027 02:19 PM","TOTALCUSTS":"1"},"type":"Feature"}
 ]}

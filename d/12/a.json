@@ -14,7 +14,7 @@
 {"geometry":null,"properties":{"County":"LOGAN","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MADISON","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MERCER","TotOut":"0"},"type":"Feature"},
-{"geometry":null,"properties":{"County":"MIAMI","TotOut":"3"},"type":"Feature"},
+{"geometry":null,"properties":{"County":"MIAMI","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"MONTGOMERY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PICKAWAY","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"PREBLE","TotOut":"0"},"type":"Feature"},
@@ -23,8 +23,6 @@
 {"geometry":null,"properties":{"County":"UNION","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"VAN WERT","TotOut":"0"},"type":"Feature"},
 {"geometry":null,"properties":{"County":"WARREN","TotOut":"2"},"type":"Feature"},
-{"geometry":null,"properties":{"TotalOut":"5","UMTime":"null","UMessage":"null"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.037975,39.354179],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"01/02/2027 06:00 PM","INCIDENTID":"1828318","IND":"D","LAT":"39.35417926","LNG":"-84.0379747372681","OutageTime":"01/02/2027 11:41 AM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.18388,40.012404],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"01/02/2027 04:00 PM","INCIDENTID":"1828326","IND":"D","LAT":"40.01240431","LNG":"-84.1838803149335","OutageTime":"01/02/2027 02:00 PM","TOTALCUSTS":"2"},"type":"Feature"},
-{"geometry":{"coordinates":[-84.182133,39.941722],"type":"Point"},"properties":{"COUNTY":"MIAMI","EstimateTime":"01/02/2027 05:00 PM","INCIDENTID":"1828328","IND":"D","LAT":"39.94172164","LNG":"-84.1821326126464","OutageTime":"01/02/2027 02:19 PM","TOTALCUSTS":"1"},"type":"Feature"}
+{"geometry":null,"properties":{"TotalOut":"2","UMTime":"null","UMessage":"null"},"type":"Feature"},
+{"geometry":{"coordinates":[-84.038947,39.353441],"type":"Point"},"properties":{"COUNTY":"WARREN","EstimateTime":"01/02/2027 06:00 PM","INCIDENTID":"1828318","IND":"D","LAT":"39.35344056","LNG":"-84.0389472674381","OutageTime":"01/02/2027 11:41 AM","TOTALCUSTS":"2"},"type":"Feature"}
 ]}

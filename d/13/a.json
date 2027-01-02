@@ -1,3 +1,4 @@
 {"type":"FeatureCollection","features":[
-{"geometry":{"coordinates":[-87.150446,41.585678],"type":"Point"},"properties":{"affected":1,"cause":"equipment","city":"PORTAGE","comment":"equipment","lat":41.585678,"lng":-87.150446,"maxAffected":1,"reported":"2027-01-01T19:10:00","restore":"2027-01-02T03:29:00Z","status":"Crew Assigned","stormMode":false,"zip":"46368"},"type":"Feature"}
+{"geometry":{"coordinates":[-87.150446,41.585678],"type":"Point"},"properties":{"affected":1,"cause":"equipment","city":"PORTAGE","comment":"equipment","lat":41.585678,"lng":-87.150446,"maxAffected":1,"reported":"2027-01-01T19:10:00","restore":"2027-01-02T03:29:00Z","status":"Crew Assigned","stormMode":false,"zip":"46368"},"type":"Feature"},
+{"geometry":{"coordinates":[-87.346502,41.53112],"type":"Point"},"properties":{"affected":1,"cause":"Not Yet Determined","city":"GARY","comment":"Not Yet Determined","lat":41.53112,"lng":-87.346502,"maxAffected":1,"reported":"2027-01-01T23:43:00","restore":"2027-01-02T02:45:00Z","status":"Assessment in Progress","stormMode":false,"zip":"46408"},"type":"Feature"}
 ]}
